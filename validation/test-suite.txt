@@ -1,0 +1,44 @@
+1262 of 1276 tests pass, 14 fail; the failures concern the route finder and the wide search, not the checks of this layout
+
+Every test file ran on its own, on a frozen copy of the packaged program.
+
+| Test file | Passed | Failed |
+| --- | --- | --- |
+| test_catalogue.py | 110 | 0 |
+| test_checkpoint.py | 9 | 0 |
+| test_cli.py | 32 | 0 |
+| test_codec.py | 101 | 0 |
+| test_drawing.py | 25 | 0 |
+| test_engine.py | 2 | 0 |
+| test_geometry.py | 31 | 0 |
+| test_harness.py | 9 | 0 |
+| test_holds.py | 201 | 0 |
+| test_integration.py | 3 | 0 |
+| test_metrics.py | 11 | 0 |
+| test_refuter.py | 8 | 0 |
+| test_report.py | 21 | 0 |
+| test_router.py | 125 | 4 |
+| test_scene.py | 22 | 0 |
+| test_search.py | 54 | 10 |
+| test_starts.py | 17 | 0 |
+| test_validator.py | 359 | 0 |
+| test_vectors.py | 122 | 0 |
+
+Failing tests:
+
+- `test_v7_loop_each` (test_router.py): ran into its time limit
+- `test_cleanup_preserves_tool_clearance` (test_router.py): ran into its time limit
+- `test_wall_datum_allowance_over` (test_router.py): wrong result or error, cause not clarified
+- `test_seeded_fresh_processes` (test_router.py): ran into its time limit
+- `test_identity_batch_drift` (test_search.py): ran into its time limit
+- `test_h4_seeded_resume_workers` (test_search.py): ran into its time limit
+- `test_h3_legalisation_exhausted_not_counted` (test_search.py): wrong result or error, cause not clarified
+- `test_screen_fuse_in_its_holder` (test_search.py): ran into its time limit
+- `test_h47_five_distinct_ancestors` (test_search.py): wrong result or error, cause not clarified
+- `test_h47_same_ancestor` (test_search.py): ran into its time limit
+- `test_h47_duplicate_archive` (test_search.py): ran into its time limit
+- `test_h5_shorter_blocked` (test_search.py): ran into its time limit
+- `test_h4_forged_ancestry` (test_search.py): ran into its time limit
+- `test_h4_refined_placement_follows_from_its_start` (test_search.py): ran into its time limit
+
+The route finder and the search only propose layouts. The packaged layout was judged by the validator, the joint proof and the cross-check, whose own tests all pass. Until the failing tests are repaired, do not rely on a new wide search with this version.

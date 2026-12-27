@@ -1,0 +1,64 @@
+group,id,maker,model,quantity,unit,used_for,basis
+part,ahct-breakout,Adafruit,74AHCT125,1,piece,shifter-1,shop listing
+part,ahct-dip,Texas Instruments,SN74AHCT125N,1,piece,shifter-2,shop listing
+part,am1,Carling,AM1-B0-34-625-501-C,1,piece,switch,user decision
+part,blue-2302,Blue Sea Systems,2302,1,piece,gnd,maker data sheet
+part,blue-2307,Blue Sea Systems,2307,1,piece,hv,maker data sheet
+part,blue-5045,Blue Sea Systems,5045,1,piece,branch-block,maker data sheet
+part,breather-m12,COSIBOA,B0C328HWV7,1,piece,breather,shop listing
+part,control-perfboard,unknown,"unknown, not chosen",1,piece,pcb,estimate
+part,d1115c,CZH-LABS,D-1115C,1,piece,lvd,user decision
+part,dfplayer-mini,DFRobot,DFPlayer Mini,1,piece,audio,shop listing
+part,din35,unknown,"unknown, not chosen",1,piece,main-rail,estimate
+part,divider-10k,ELEGOO,B072BL2VX1,1,piece,divider-r10k,shop listing
+part,divider-22k,ELEGOO,B072BL2VX1,1,piece,divider-r22k,shop listing
+part,dt-plug,TE Connectivity,114017-ZZ,4,piece,"dt6p-plug-c5, dt6p-plug-c6, dt6s-plug-c5, dt6s-plug-c6",user decision
+part,dt6p,TE Connectivity,DT04-6P-C015,1,piece,dt6p,user decision
+part,dt6s,TE Connectivity,DT06-6S-C015,1,piece,dt6s,user decision
+part,dt8p,TE Connectivity,DT04-08PA-C015,1,piece,dt8p,user decision
+part,dt8s,TE Connectivity,DT06-08SA-C015,1,piece,dt8s,user decision
+part,fan-class,unknown,"unknown, not chosen",1,piece,fan,estimate
+part,five-inline-fuse-part,unknown,"unknown, not chosen",1,piece,five-inline-fuse,estimate
+part,generic-nine,Generic,B0G5L9M261,1,piece,nine,estimate
+part,klkd010,Littelfuse,KLKD010,1,piece,main-fuse,user decision
+part,lpsm0001z,Littelfuse,LPSM0001Z,1,piece,main-holder,user decision
+part,mzhou-five,MZHOU,10-72V to 5V5A 2S,1,piece,five,shop listing
+part,nano-esp32,Arduino,ABX00083,1,piece,nano,shop listing
+part,pg16-bat,Anyinn,B0FC2Z2NTR,1,piece,bat,shop listing
+part,pg16-key,Anyinn,B0FC2Z2NTR,1,piece,key,shop listing
+part,pg16-leg,Anyinn,B0FC2Z2NTR,1,piece,leg,shop listing
+part,pg16-mast,Anyinn,B0FC2Z2NTR,1,piece,mast,shop listing
+part,pin16,TE Connectivity,0460-202-16141,12,piece,dt6p-contact-c1 .. dt8p-contact-c8,user decision
+part,ryobi,Ryobi,OP40606VNM,1,piece,battery,estimate
+part,ryobi-receiver,Terrafirma,B07J17Z42R,1,piece,battery-receiver,shop listing
+part,sense-470k,ELEGOO,B072BL2VX1,1,piece,sense-resistor,shop listing
+part,signal-470r,ELEGOO,B072BL2VX1,4,piece,"data-r2, data-r3, data-r4, data-r5",shop listing
+part,socket16,TE Connectivity,0462-201-16141,12,piece,dt6s-contact-c1 .. dt8s-contact-c8,user decision
+part,strap-button-bank,Gebildet,B0B8Z14K3T,1,piece,strap-buttons,shop listing
+part,usb-panel,ANMBEST,B09QLR3ZG6,1,piece,usb,shop listing
+part,wedge-w6p,TE Connectivity,W6P,1,piece,dt6p-wedge,user decision
+part,wedge-w6s,TE Connectivity,W6S,1,piece,dt6s-wedge,user decision
+part,wedge-w8p,TE Connectivity,W8P,1,piece,dt8p-wedge,user decision
+part,wedge-w8s,TE Connectivity,W8S,1,piece,dt8s-wedge,user decision
+part,wg18-40s2420,"Shenzhen Wengao Electronic Co., Ltd.",WG18-40S2420,1,piece,wg,user decision
+part,zulkit-400,Zulkit,B09BHVCNWP,1,piece,box,shop listing
+part,sealed-crimp-class,unknown,"sealed crimp splice, product not chosen",13,piece,"five-input-protected, five-input-return, five-logic, five-output-return, hv-five, hv-nine, hv-wg, nine-input-return, nine-output-return, nine-vin, wg-block, wg-input-return, wg-output-return",estimate
+terminal,ring small,unknown,product not chosen,6,piece,bar screws,estimate
+terminal,ring small+mid,unknown,product not chosen,5,piece,bar screws,estimate
+wire,12 AWG black,,stranded silicone,1.57,m on the model,add 60 mm per wire and reserve,derived
+wire,12 AWG red,,stranded silicone,2.77,m on the model,add 60 mm per wire and reserve,derived
+wire,14 AWG black,,stranded silicone,0.33,m on the model,add 60 mm per wire and reserve,derived
+wire,14 AWG red,,stranded silicone,0.32,m on the model,add 60 mm per wire and reserve,derived
+wire,16 AWG black,,stranded silicone,2.01,m on the model,add 60 mm per wire and reserve,derived
+wire,16 AWG red,,stranded silicone,3.71,m on the model,add 60 mm per wire and reserve,derived
+wire,18 AWG black,,stranded silicone,0.18,m on the model,add 60 mm per wire and reserve,derived
+wire,18 AWG blue,,stranded silicone,0.13,m on the model,add 60 mm per wire and reserve,derived
+wire,18 AWG red,,stranded silicone,0.44,m on the model,add 60 mm per wire and reserve,derived
+wire,20 AWG black,,stranded silicone,1.02,m on the model,add 60 mm per wire and reserve,derived
+wire,20 AWG blue,,stranded silicone,2.48,m on the model,add 60 mm per wire and reserve,derived
+wire,20 AWG grey,,stranded silicone,1.16,m on the model,add 60 mm per wire and reserve,derived
+wire,22 AWG black,,stranded silicone,1.46,m on the model,add 60 mm per wire and reserve,derived
+wire,22 AWG orange,,stranded silicone,0.33,m on the model,add 60 mm per wire and reserve,derived
+wire,22 AWG violet,,stranded silicone,0.37,m on the model,add 60 mm per wire and reserve,derived
+wire,22 AWG yellow,,stranded silicone,1.53,m on the model,add 60 mm per wire and reserve,derived
+wire,USB cable,,,0.29,m on the model,add 60 mm per wire and reserve,derived

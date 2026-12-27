@@ -1,0 +1,1853 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "A-10": {
+      "id": "A-10",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-10",
+      "note": "Lead-bank geometry provisional where exact offset not documented",
+      "revision": null
+    },
+    "A-11": {
+      "id": "A-11",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-11",
+      "note": "A-11 lead budgets; 9 V 250 mm kept as an unverified allowance (R10)",
+      "revision": null
+    },
+    "A-12": {
+      "id": "A-12",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-12",
+      "note": "Stock and nominal service slack; not measured or recoverable payout",
+      "revision": null
+    },
+    "A-13": {
+      "id": "A-13",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-13",
+      "note": "Provisional service-loop reserve",
+      "revision": null
+    },
+    "A-14": {
+      "id": "A-14",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-14",
+      "note": "Nominal tool radii; prove swept access to open rim",
+      "revision": null
+    },
+    "A-15": {
+      "id": "A-15",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-15",
+      "note": "Service reserves and preliminary Nano lift allowance",
+      "revision": null
+    },
+    "A-18": {
+      "id": "A-18",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-18",
+      "note": "Jacket cores require a measured section; packing below is provisional",
+      "revision": null
+    },
+    "A-19": {
+      "id": "A-19",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-19",
+      "note": "Jacket allowance OD and length; not measured",
+      "revision": null
+    },
+    "A-20": {
+      "id": "A-20",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-20",
+      "note": "Worn strict side policy selected by D-13, not a fixed physical placement",
+      "revision": null
+    },
+    "A-21": {
+      "id": "A-21",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-21",
+      "note": "Unsourced typical chassis ampacity and 0.7 bundle factor; diagnostic only",
+      "revision": null
+    },
+    "A-22": {
+      "id": "A-22",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-22",
+      "note": "Historical nameplate is not a limiter",
+      "revision": null
+    },
+    "A-23": {
+      "id": "A-23",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-23",
+      "note": "Hot-zone path metric, not temperature",
+      "revision": null
+    },
+    "A-3": {
+      "id": "A-3",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-3",
+      "note": "Provisional wire OD by gauge",
+      "revision": null
+    },
+    "A-5": {
+      "id": "A-5",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-5",
+      "note": "Provisional allowance classes; no measured tolerances",
+      "revision": null
+    },
+    "A-6": {
+      "id": "A-6",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-6",
+      "note": "Inflated floor body wall margin",
+      "revision": null
+    },
+    "A-7": {
+      "id": "A-7",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-7",
+      "note": "Board spacing applies in addition to both D-6a gaps",
+      "revision": null
+    },
+    "A-9": {
+      "id": "A-9",
+      "kind": "requirement",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-9",
+      "note": "Required straight from the actual wire exit",
+      "revision": null
+    },
+    "D-0": {
+      "id": "D-0",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-0",
+      "note": "User answered \"Q0 is up to date\"; orchestrator interpreted the packaged requirements as standing; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-1": {
+      "id": "D-1",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-1",
+      "note": "User decided. Existing R1/R3/R5 and 178 mm confirmed; Blue Sea 5045 and TE cavity wiring scope only; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-10": {
+      "id": "D-10",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-10",
+      "note": "User decided. Shenzhen Wengao Electronic Co., Ltd. WG18-40S2420 on base plate, fins toward lid and worn vertical; internal 5 V fan and aluminium base spreader reserve, no MPN selected for either class; installed state base_fan_only (tool reading of D-10, not the user's words); layout only",
+      "revision": "2026-12-24"
+    },
+    "D-11": {
+      "id": "D-11",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-11",
+      "note": "User decided. TE Connectivity DT04-08PA-C015, DT06-08SA-C015, DT04-6P-C015, DT06-6S-C015, 0460-202-16141, 0462-201-16141, W8P, W8S, W6P, W6S and 114017-ZZ; BNTECHGO 16 AWG silicone spool actual OD must be measured and ≤3.05 mm; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-12": {
+      "id": "D-12",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-12",
+      "note": "User selected; r1 scope added on oversight’s instruction, not a new user selection. Shenzhen Wengao Electronic Co., Ltd. WG18-40S2420 only, model identity not confirmed on received unit; H-38 layout provisional, rating conformance remains failed; layout only",
+      "revision": "r1"
+    },
+    "D-13": {
+      "id": "D-13",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-13",
+      "note": "User decided. Anyinn B0FC2Z2NTR mast and KEY up, legs and BAT down; ANMBEST B09QLR3ZG6 up, Carling AM1-B0-34-625-501-C down, COSIBOA B0C328HWV7 any side wall in strict scenario; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-14": {
+      "id": "D-14",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-14",
+      "note": "User decided. ANMBEST B09QLR3ZG6 capped IP67 panel USB and four Anyinn B0FC2Z2NTR PG16 glands (mast/legs/KEY/BAT); no USB gland; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-15": {
+      "id": "D-15",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-15",
+      "note": "Entered by the overseer at the user’s request. Converter lead sealed crimp splice class only; no maker or MPN selected, place every splice, prefer fewer and retain factory accessories; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-16": {
+      "id": "D-16",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-16",
+      "note": "Entered by the overseer at the user’s request. Anyinn B0FC2Z2NTR mast, leg and KEY service loops; provisional 40 × 44 × 34 mm reserve, no approved withdrawal length inferred; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-17": {
+      "id": "D-17",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-17",
+      "note": "Entered by the overseer at the user’s request. All selected parts: count explicitly labelled layout-only candidates without known violations; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-18": {
+      "id": "D-18",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-18",
+      "note": "Entered by the overseer at the user’s request. No wing reserve or added wing connector for the selected parts; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-19": {
+      "id": "D-19",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-19",
+      "note": "User form answer. For drawings only, assume that the four PG16 glands, the USB socket, the master switch and the vent fit the box walls; every layout is marked wall fit not checked; a known mismatch still fails. Covers unknown wall thickness or accepted range only; not a measurement; layout only",
+      "revision": "2026-12-25"
+    },
+    "D-2": {
+      "id": "D-2",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-2",
+      "note": "User decided. CZH-LABS D-1115C bare 36 V board and external B−/L−/B+/L+ topology; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-3": {
+      "id": "D-3",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-3",
+      "note": "User decided. ELEGOO B072BL2VX1 class 470 kΩ resistor inside shrink at the HV stud; exact resistor not identified; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-4": {
+      "id": "D-4",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-4",
+      "note": "User delegated the numerical choice; orchestrator chose. All selected wiring classes, including USB: minimum 6 × OD measured at the wire centreline; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-5": {
+      "id": "D-5",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-5",
+      "note": "User delegated a proposal; orchestrator proposed candidate only. Fastronix B019BIVBGS replaced; Blue Sea 6006 was an unselected candidate, superseded by D-7; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-6a": {
+      "id": "D-6a",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-6a",
+      "note": "User chose the gaps; orchestrator interpreted both as simultaneous. All selected bodies: simultaneous 3 mm nominal and 2 mm inflated gap; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-6b": {
+      "id": "D-6b",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-6b",
+      "note": "User decided. All wire exits: minimum 2 mm surplus beyond each required straight; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-6c": {
+      "id": "D-6c",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-6c",
+      "note": "User decided. All wires: 0.25 mm separation outside declared bundles; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-7": {
+      "id": "D-7",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-7",
+      "note": "User selected; r1 scope added on oversight’s instruction, not a new user selection. Carling AM1-B0-34-625-501-C as master switch; only missing exact sealing, DC make/break and panel-thickness evidence in scope; no waiver of documented mismatch; layout only",
+      "revision": "r1"
+    },
+    "D-8": {
+      "id": "D-8",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-8",
+      "note": "User decided. Littelfuse KLKD010 and Littelfuse LPSM0001Z on a short 35 mm DIN rail; no rail maker or MPN selected; layout only",
+      "revision": "2026-12-24"
+    },
+    "D-9": {
+      "id": "D-9",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-9",
+      "note": "User decided. Littelfuse KLKD010 remains 10 A; Ryobi OP40606VNM battery continuous ceiling 7 A, enforcement and measurement open; layout only",
+      "revision": "2026-12-24"
+    },
+    "H-1": {
+      "id": "H-1",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-1",
+      "note": "Keep inherited hardware and wiring; no substitutions without written authority.",
+      "revision": null
+    },
+    "H-10": {
+      "id": "H-10",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-10",
+      "note": "Zulkit fixed nominal enclosure with gasket, plate and hinge",
+      "revision": null
+    },
+    "H-11": {
+      "id": "H-11",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-11",
+      "note": "Sealed box; M12 ePTFE breather only, no open vents or speaker opening",
+      "revision": null
+    },
+    "H-12": {
+      "id": "H-12",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-12",
+      "note": "Specified PG16; no substitution of supplied NPT glands",
+      "revision": null
+    },
+    "H-13": {
+      "id": "H-13",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-13",
+      "note": "DT mates inline outside glands",
+      "revision": null
+    },
+    "H-14": {
+      "id": "H-14",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-14",
+      "note": "Backpack mounting, free lid, switch reach and breather exposure",
+      "revision": null
+    },
+    "H-15": {
+      "id": "H-15",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-15",
+      "note": "Worn exit roles",
+      "revision": null
+    },
+    "H-16": {
+      "id": "H-16",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-16",
+      "note": "External battery below enclosure, converters above",
+      "revision": null
+    },
+    "H-17": {
+      "id": "H-17",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-17",
+      "note": "Boot or IP67 switch with obvious OFF, capped IP67 USB; DC switching ≥25 A at ≥42 V per 06 N5",
+      "revision": null
+    },
+    "H-21": {
+      "id": "H-21",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-21",
+      "note": "Brightness-cap case ≤60 °C over 600 s; no vent cuts",
+      "revision": null
+    },
+    "H-30": {
+      "id": "H-30",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-30",
+      "note": "HV, separate returns, 24 V fused branches, 9 V Nano VIN only, 5 V logic and fan",
+      "revision": null
+    },
+    "H-31": {
+      "id": "H-31",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-31",
+      "note": "Main switch follows main fuse",
+      "revision": null
+    },
+    "H-32": {
+      "id": "H-32",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-32",
+      "note": "Separate 4/3/1/1 A branches; 10 A main superseded in type only",
+      "revision": null
+    },
+    "H-33": {
+      "id": "H-33",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-33",
+      "note": "Gauge/paired return and insulation schedule as amended",
+      "revision": null
+    },
+    "H-34": {
+      "id": "H-34",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-34",
+      "note": "R1, R3, R5 conductor changes",
+      "revision": null
+    },
+    "H-35": {
+      "id": "H-35",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-35",
+      "note": "DT cavity uses after decisions",
+      "revision": null
+    },
+    "H-36": {
+      "id": "H-36",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-36",
+      "note": "Size 16 components, superseded contact range per D-11",
+      "revision": null
+    },
+    "H-37": {
+      "id": "H-37",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-37",
+      "note": "≤178 mm unfused battery positive inside box",
+      "revision": null
+    },
+    "H-38": {
+      "id": "H-38",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-38",
+      "note": "27–42 V operating coverage required; 18–45 V selection guidance is not a device rating",
+      "revision": null
+    },
+    "H-39": {
+      "id": "H-39",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-39",
+      "note": "SPK pair leaves via mast DT8 c6/c7, not grounded",
+      "revision": null
+    },
+    "H-40": {
+      "id": "H-40",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-40",
+      "note": "Perpendicular exits",
+      "revision": null
+    },
+    "H-42": {
+      "id": "H-42",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-42",
+      "note": "Constant-radius arcs; no reversals or needless loops",
+      "revision": null
+    },
+    "H-50": {
+      "id": "H-50",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-50",
+      "note": "Reach fuses with lid open",
+      "revision": null
+    },
+    "H-51": {
+      "id": "H-51",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-51",
+      "note": "Straight USB, unplug before lift, antenna and SD clear",
+      "revision": null
+    },
+    "H-52": {
+      "id": "H-52",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-52",
+      "note": "LVD adjustment and meter access",
+      "revision": null
+    },
+    "H-53": {
+      "id": "H-53",
+      "kind": "requirement",
+      "locator": "requirements/01-hard-requirements.md#H-53",
+      "note": "Recoverable service loops and ≤100 mm mast clamp centreline distance",
+      "revision": null
+    },
+    "K12-data": {
+      "id": "K12-data",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#k12-physical-fit-is-an-eighth-evidence-result",
+      "note": "An inherited reserve tests modeled space only, not physical fit, travel or cut lengths.",
+      "revision": "2026-12-25"
+    },
+    "K6-data": {
+      "id": "K6-data",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#k6-current-cases-state-their-question",
+      "note": "Derived topology coverage and conventional sizing only. Does not assert a cutoff or current limit.",
+      "revision": "2026-12-25"
+    },
+    "K7-data": {
+      "id": "K7-data",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#k7-continuous-ampacity-is-a-seventh-evidence-result",
+      "note": "Unverified one-time 0.7 layout derate; actual closed-box applicability remains unknown.",
+      "revision": "2026-12-25"
+    },
+    "K8-data": {
+      "id": "K8-data",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#k8-panel-fit",
+      "note": "No established wall thickness or accepted panel range; all present as null, with provenance and alternatives. The earlier nominal wall figure and unlocated/missing alternatives remain contextual notes only.",
+      "revision": "2026-12-25"
+    },
+    "N1-answer": {
+      "id": "N1-answer",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#answers-to-n1n5 (N1)",
+      "note": "User answered \"As recommended\"; main fuse and matching holder at least 58 V DC, 10 A element retained; layout only",
+      "revision": "2026-12-24"
+    },
+    "N5-answer": {
+      "id": "N5-answer",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#answers-to-n1n5 (N5)",
+      "note": "User answered \"As recommended\"; document DC switching at least 25 A at at least 42 V; boot or IP67; layout only",
+      "revision": "2026-12-24"
+    },
+    "adapter": {
+      "id": "adapter",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B07J17Z42R",
+      "note": "Terrafirma 40 V receiver/saddle; mounted outside below enclosure; exact dimensions unverified",
+      "revision": null
+    },
+    "am1-catalog": {
+      "id": "am1-catalog",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.carlingtech.com/sites/default/files/documents/CB_Catalog.pdf#page=214",
+      "note": "Carling CB catalogue printed p. 214 (OL1), not exact duty",
+      "revision": "June 2025"
+    },
+    "am1-draw": {
+      "id": "am1-draw",
+      "kind": "manufacturer_drawing",
+      "locator": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7980/ASeriesdatasheet.pdf#page=15",
+      "note": "p. 15 sealed toggle, p. 10 bus screw; mm/inch print conflicts at bushing and line-end offsets",
+      "revision": "031725"
+    },
+    "am1-label-observation": {
+      "id": "am1-label-observation",
+      "kind": "project_document",
+      "locator": "https://www.carlingtech.com/sites/default/files/documents/A-Series_datasheet.pdf#page=4; design/ADJUDICATION.md#data-rulings (R13)",
+      "note": "Maker drawing and ordering code report no legend; an actual landed unit and visible marking are unverified.",
+      "revision": null
+    },
+    "am1-old": {
+      "id": "am1-old",
+      "kind": "manufacturer_spec",
+      "locator": "https://res.ameya360.com/C2/98/B2/77A9981F1F7CFA63D89BB5EAA0_A.pdf#page=1",
+      "note": "Superseded A-series metal-toggle IP claim, not exact evidence",
+      "revision": "2015"
+    },
+    "am1-pad": {
+      "id": "am1-pad",
+      "kind": "inference",
+      "locator": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/7980/ASeriesdatasheet.pdf#page=15",
+      "note": "Drawing review: 15.87 mm is from breaker face; 3.17 mm is the pad height. Projection from pad is 12.70 mm. No established O-ring stand-off.",
+      "revision": "031725"
+    },
+    "am1-spec": {
+      "id": "am1-spec",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.carlingtech.com/sites/default/files/documents/A-Series_datasheet.pdf#page=4",
+      "note": "pp. 4–6 exact code rating, series-cycle guidance, configuration short-circuit (not exact-part DC load make/break or ingress evidence)",
+      "revision": null
+    },
+    "audio": {
+      "id": "audio",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B089D5NLW1",
+      "note": "DFRobot DFPlayer Mini UART/SD/SPK",
+      "revision": null
+    },
+    "axial-mf-25-size": {
+      "id": "axial-mf-25-size",
+      "kind": "manufacturer_spec",
+      "locator": "https://yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-MFR_DATASHEET.pdf#page=3",
+      "note": "YAGEO MFR-25 standard 1/4 W body 6.3 ±0.5 × Ø2.4 ±0.2 mm; MFR25S miniature 1/4 W body 3.4 ±0.3 × Ø1.9 ±0.2 mm (200 V maximum working voltage). Exact package example; not a part selection or any rating of the installed sense resistor.",
+      "revision": "3 April 2024 V.4"
+    },
+    "bar-scale": {
+      "id": "bar-scale",
+      "kind": "inference",
+      "locator": "agent://ConnectorsBars (2302/2307 geometry); 2302 and 2303–2307 catalogue drawings",
+      "note": "Scaled screw/stud offsets and cover elevations; minimum support clearances use smaller opening, outer obstacles use larger envelope",
+      "revision": null
+    },
+    "battery-doc": {
+      "id": "battery-doc",
+      "kind": "project_document",
+      "locator": "source/docs/ryobi-battery.md:3-44",
+      "note": "OP40606VNM, 6.0 Ah; 27–42 V design, not measured; OP406 class size and mass only, BMS limits unpublished; 10S vs 20S2P contradiction",
+      "revision": null
+    },
+    "block-draw": {
+      "id": "block-draw",
+      "kind": "manufacturer_drawing",
+      "locator": "https://d2pyqm2yd3fw2i.cloudfront.net/files/resources/dimensioned_drawing/5045.pdf",
+      "note": "Current manufacturer dimension drawing; 5045 page 1",
+      "revision": "PDF created 2015-09-02"
+    },
+    "block-sheet": {
+      "id": "block-sheet",
+      "kind": "manufacturer_drawing",
+      "locator": "https://d2pyqm2yd3fw2i.cloudfront.net/files/resources/sales_sheets/BSS-080-SB-1125-Sell_Sheet_ST-Blade_Compact.pdf",
+      "note": "5045 dimensional corroboration",
+      "revision": "rev 003 (2025)"
+    },
+    "block-spec": {
+      "id": "block-spec",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.bluesea.com/products/5045/ST_Blade_Compact_Fuse_Blocks_-_4_Circuits",
+      "note": "Manufacturer DC specifications",
+      "revision": null
+    },
+    "board-geometry": {
+      "id": "board-geometry",
+      "kind": "inference",
+      "locator": "requirements/02-hardware-and-dimensions.md:44-48; source/docs/wiring.md:62-115",
+      "note": "Fresh provisional local pad/support/service geometry; not a solder map or legacy port assignment 172.7×52.1×11.6 board-and-standoff assembly allowance; no board drill/pad pattern is measured.",
+      "revision": null
+    },
+    "box-doc": {
+      "id": "box-doc",
+      "kind": "project_document",
+      "locator": "source/docs/electrical-enclosure.md:29-46,88-209",
+      "note": "Worn mounting, provisional exterior allowances, independent branch values and service access",
+      "revision": null
+    },
+    "breather": {
+      "id": "breather",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0C328HWV7",
+      "note": "COSIBOA M12×1.5 ePTFE; exact geometry/ratings not verified",
+      "revision": null
+    },
+    "breather-thread": {
+      "id": "breather-thread",
+      "kind": "inference",
+      "locator": "https://www.amazon.com/dp/B0C328HWV7 (title and bullet M12x1.5-10mm); https://m.media-amazon.com/images/I/41hUnrBD+BL._AC_SL1005_.jpg",
+      "note": "10 mm is an inferred thread length from the listing name; nut and ring dimensions and panel acceptance unknown.",
+      "revision": null
+    },
+    "buttons": {
+      "id": "buttons",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0B8Z14K3T",
+      "note": "Gebildet 12 mm IP67 prewired momentary button family; electrical/physical fit on the straps unmeasured",
+      "revision": null
+    },
+    "buttons-doc": {
+      "id": "buttons-doc",
+      "kind": "project_document",
+      "locator": "source/docs/parts-list.md:143",
+      "note": "Gebildet prewired 12 mm IP67 class, four buttons plus common; strap geometry unknown",
+      "revision": null
+    },
+    "cap-abort-guard": {
+      "id": "cap-abort-guard",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md §2 guarded-rule vocabulary and §5 commissioning plan; requirements/01-hard-requirements.md#H-21",
+      "note": "The diagnostic legacy test abort threshold uses the guarded 60 °C cap. This is a tool ceiling, not a pre-wear measurement or test approval.",
+      "revision": null
+    },
+    "converter-model": {
+      "id": "converter-model",
+      "kind": "inference",
+      "locator": "agent://PowerParts (WG and MZHOU); agent://ConverterCooling §5; requirements/03-assumptions-and-unverified.md#A-10",
+      "note": "Fresh nominal exit offsets, grommet/banks, mounting and retention envelopes; do not conflate with a measured lead boundary",
+      "revision": null
+    },
+    "cool-reserve": {
+      "id": "cool-reserve",
+      "kind": "inference",
+      "locator": "agent://ConverterCooling §5; design/ARCHITECTURE.md (Catalogue evidence and §5 thermal checks)",
+      "note": "60 mm inlet, 50 mm outlet, fin-top clearance 20 mm, spreader footprint per D-21; no spreader installed; the 50×39×27 mm lead fan-out block is withdrawn (R29), the four leads are modelled and checked one by one",
+      "revision": null
+    },
+    "cool-study": {
+      "id": "cool-study",
+      "kind": "inference",
+      "locator": "agent://ConverterCooling §§1–6; requirements/06-decisions.md (Cooling findings)",
+      "note": "35 °C shade, still air, back blocked and earlier studies (55.9/186.4 W); estimates, not limits or revised D-9 commissioning loads",
+      "revision": null
+    },
+    "cool-sun": {
+      "id": "cool-sun",
+      "kind": "inference",
+      "locator": "agent://ConverterCooling §4",
+      "note": "Full-sun estimated unloaded internal air 53–64 °C at 35 °C ambient; no fan state or unloaded efficiency established",
+      "revision": null
+    },
+    "czh-d1021": {
+      "id": "czh-d1021",
+      "kind": "manufacturer_spec",
+      "locator": "https://czh-labs.com/u_file/1908/file/83699e58d5.pdf#page=3",
+      "note": "D-1021 V3.0 36 V boxed unit, its documented common-positive/negative-switching topology is not evidence for bare D-1115C",
+      "revision": "2019-08-15"
+    },
+    "czh-draw": {
+      "id": "czh-draw",
+      "kind": "manufacturer_drawing",
+      "locator": "https://czh-labs.com/u_file/1901/file/33bc1a484d.pdf#page=7",
+      "note": "Shared bare C/D board drawing, p. 7: 72.5×47.352×28, 66.5×41.352 mounting centres, terminal order",
+      "revision": "PDF created 2016-04-15"
+    },
+    "czh-spec": {
+      "id": "czh-spec",
+      "kind": "manufacturer_spec",
+      "locator": "https://czh-labs.com/u_file/1901/file/33bc1a484d.pdf#page=6",
+      "note": "Bare D-1115C p. 5–7, 13–48 V, currents, threshold and hold; no transient spec",
+      "revision": "PDF created 2016-04-15"
+    },
+    "data-r10": {
+      "id": "data-r10",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R10)",
+      "note": "Unverified geometry and stock allowances only; no qualification of actual components.",
+      "revision": "2026-12-25"
+    },
+    "data-r11": {
+      "id": "data-r11",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R11)",
+      "note": "Inferred hole margins, pre-exit lengths, and reserve-travel proxies. Actual fit and travel remain unknown.",
+      "revision": "2026-12-25"
+    },
+    "data-r12": {
+      "id": "data-r12",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R12)",
+      "note": "WG trim_allowed models an alternative, not authority to trim or remove a factory lead.",
+      "revision": "2026-12-25"
+    },
+    "data-r13": {
+      "id": "data-r13",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R13)",
+      "note": "Provisional AM1 label reserve; no verified visible marking.",
+      "revision": "2026-12-25"
+    },
+    "data-r16": {
+      "id": "data-r16",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Inherited hardware continues under H-1 and its 02 row, not a new selection or exact-unit approval.",
+      "revision": "2026-12-25"
+    },
+    "data-r19": {
+      "id": "data-r19",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R19)",
+      "note": "The 9 V converter trim_allowed tool model is inferred, not permission to cut; 0.0 mm pre-exit follows from its coincident modelled contact and exit points and says nothing about the actual internal lead path.",
+      "revision": null
+    },
+    "data-r22": {
+      "id": "data-r22",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md §Data rulings R22; requirements/03-assumptions-and-unverified.md A-12; requirements/06-decisions.md D-16",
+      "note": "30 mm modeled recoverable payout is a tool allowance only. Keep the 40 × 44 × 34 mm reserve, 60 mm modeled extra wire and 6 × OD bend radius. Neither the allowance nor a clear U-bend proves needed or achieved payout; Q10 and physical fit stay open.",
+      "revision": null
+    },
+    "data-r23": {
+      "id": "data-r23",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md §Data rulings R23; requirements/01-hard-requirements.md H-13, H-40, H-41; requirements/06-decisions.md D-6 and D-16",
+      "note": "120 mm modeled gland-face to inline DT housing datum for both assemblies. At 6 × maximum wire OD, gland face to housing needs at least 103 mm (mast) and 99 mm (leg) for the modelled transition; this is minimum axial pigtail space, not a cut length. Approximate inline-axis seat and distal access reserve move with the models; gland relief and restraint do not. Measured hand-off position and cable length stay null.",
+      "revision": null
+    },
+    "data-r24": {
+      "id": "data-r24",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md §Data rulings R24; requirements/06-decisions.md D-16; tests/fixtures/routing/loop_cell.py",
+      "note": "Position of the approved 40 × 44 × 34 mm loop space behind each harness gland, moved inward past the 36 mm inner straight. A tool choice of position only; the size is D-16. Real wire behaviour and slack stay unmeasured.",
+      "revision": null
+    },
+    "data-r25": {
+      "id": "data-r25",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md §Data rulings R25; requirements/01-hard-requirements.md H-53",
+      "note": "Reserved space for a jacket clamp that has not been chosen. Its body, screws and fixing point are open; the space is a tool allowance, not a fit.",
+      "revision": null
+    },
+    "data-r5": {
+      "id": "data-r5",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R5)",
+      "note": "Inner wall datum, fitting bearing-face scenarios and source separation. Wall shells are written in their wall frame with unit thickness, w from -1 to 0; the unit is a template, not a thickness. No fit assumption.",
+      "revision": "2026-12-25"
+    },
+    "data-r6": {
+      "id": "data-r6",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R6)",
+      "note": "5045 terminal edge y=0, 33.4 mm from the stud. Fact inherited from dimension drawing scaled location and single-sided entry.",
+      "revision": "2026-12-25"
+    },
+    "data-r7": {
+      "id": "data-r7",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R7)",
+      "note": "Retain LVD 60×40 exact patch allowance and rebase to documented corner datum.",
+      "revision": "2026-12-25"
+    },
+    "data-r9": {
+      "id": "data-r9",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R9)",
+      "note": "External hand-off proxies are not measured positions or cut factors.",
+      "revision": "2026-12-25"
+    },
+    "dt-app": {
+      "id": "dt-app",
+      "kind": "manufacturer_spec",
+      "locator": "https://docs.rs-online.com/9955/A700000011098985.pdf",
+      "note": "TE §3.3.E/F, §6 insulation sealer and 20 mm recommendation; use stricter A-9 25 mm",
+      "revision": "B (2020-01-17)"
+    },
+    "dt-app-c3": {
+      "id": "dt-app-c3",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=114-151009&DocType=Specification%20Or%20Standard&DocLang=English&DocFormat=pdf&PartCntxt=DT04-08PA-C015",
+      "note": "TE §§2.3, 3.3.E, 6; scope and straight-wire recommendation",
+      "revision": "C3"
+    },
+    "dt-catalog": {
+      "id": "dt-catalog",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/content/dam/te-com/documents/industrial-and-commercial-transportation/global/dt-inline-catalog.pdf#page=23",
+      "note": "TE inline catalogue pp. 7, 23; sealing plug in both N/E",
+      "revision": "08-25"
+    },
+    "dt-crimp": {
+      "id": "dt-crimp",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=114-151004&DocType=Specification+Or+Standard&DocLang=English&DocFormat=pdf",
+      "note": "TE fig. 2 crimp strip length 6.35–7.92 mm, insulation gap 0.63–2.54 mm",
+      "revision": "E1"
+    },
+    "dt-feature": {
+      "id": "dt-feature",
+      "kind": "manufacturer_spec",
+      "locator": "https://atta.szlcsc.com/upload/public/pdf/source/20241111/EAE0BC5F0D1DDD74E8EC1CEE29AE79D4.pdf",
+      "note": "TE DT04-6P size/centreline feature sheet, mirrored",
+      "revision": null
+    },
+    "dt-geometry": {
+      "id": "dt-geometry",
+      "kind": "inference",
+      "locator": "agent://DTSealParts (confirmed values); agent://ConnectorsBars (cavity drawings)",
+      "note": "Local rear positions and mate/retention seats inferred from mating class; insertion, key indexing and wedgelock envelope require measurement",
+      "revision": null
+    },
+    "dt-spec": {
+      "id": "dt-spec",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=108-151009&DocType=Specification%20Or%20Standard&DocLang=English&DocFormat=pdf&PartCntxt=DT04-08PA-C015",
+      "note": "TE §3.2 contact ampacity by gauge, voltage and temperature",
+      "revision": "E"
+    },
+    "dt6p": {
+      "id": "dt6p",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=DT04-6P-XXXX&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=DT04-6P-C015",
+      "note": "TE figure and table for exact ordered component; dimensional scope only",
+      "revision": "B2"
+    },
+    "dt6p-page": {
+      "id": "dt6p-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-DT04-6P-C015.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "dt6s": {
+      "id": "dt6s",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=DT06-6S-XXXX&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=DT06-6S-C015",
+      "note": "TE figure and table for exact ordered component; dimensional scope only",
+      "revision": "B4"
+    },
+    "dt6s-page": {
+      "id": "dt6s-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-DT06-6S-C015.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "dt8p": {
+      "id": "dt8p",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=DT04-08PX-XXXX&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=DT04-08PA-C015",
+      "note": "TE figure and table for exact ordered component; dimensional scope only",
+      "revision": "B3"
+    },
+    "dt8p-page": {
+      "id": "dt8p-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-DT04-08PA-C015.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "dt8s": {
+      "id": "dt8s",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=DT06-08SX-XXXX&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=DT06-08SA-C015",
+      "note": "TE figure and table for exact ordered component; dimensional scope only",
+      "revision": "B5 (2026-07-14)"
+    },
+    "dt8s-page": {
+      "id": "dt8s-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-DT06-08SA-C015.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "eaton-nut": {
+      "id": "eaton-nut",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.eaton.com/content/dam/eaton/products/conduit-cable-and-wire-management/im/capri/cable-gland-accessories/en/eaton-capri-locknuts-earthing-locknuts-datasheet-en.pdf",
+      "note": "Other maker Pg16 polyamide locknut table (27 flats, 31.1 corners, 6 thick); not exact Anyinn dimensions",
+      "revision": null
+    },
+    "enclosure-cavity-proxy": {
+      "id": "enclosure-cavity-proxy",
+      "kind": "inference",
+      "locator": "design/ADJUDICATION.md §Data rulings R21; requirements/02-hardware-and-dimensions.md; zulkit-panel-drawing",
+      "note": "R21 tool proxy only: the supplied notched 364 × 263 × 3.5 mm plate is the basis of the 364 × 263 mm base aperture. Vertical inner wall datum and aperture share it; it is not a measured cavity, particularly below the plate. The base and lid rim apertures share the seam; retain the provisional 350 × 250 mm lid apex and loft edge solids to that free cell. The 6 mm exterior wall scenario is inside the listed 400 × 300 mm plan; it is not wall thickness. The provisional rim lip is wider than the side shell and follows the existing lid-edge outer envelope. Retain prior model hinge/latch sizes, seat them at the outside of the rim, split at the 118 mm seam, and put the proxy hinge axis on the outer knuckle boundary with −X sign (H-14/H-50, lid lifts toward +Z). Not an actual hinge axis, opening angle, clearance or latch geometry.",
+      "revision": null
+    },
+    "enclosure-model": {
+      "id": "enclosure-model",
+      "kind": "inference",
+      "locator": "agent://ConnectorsBars (Zulkit); design/ARCHITECTURE.md:39-47",
+      "note": "Inferred plate/bosses and catalogue placeholder dimensions from ambiguous enclosure drawing; the 355 × 255 chain spans posts. Earlier taper and rim/edge arithmetic were unverified and replaced by the separate plate-based cavity proxy. No value from this source establishes actual wall, floor, lid, hinge or latch geometry.",
+      "revision": null
+    },
+    "exterior_scenario": {
+      "id": "exterior_scenario",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R5); design/ARCHITECTURE.md §3 Bearing transform; https://m.media-amazon.com/images/I/61yRn10tYNL._SL1200_.jpg",
+      "note": "6.0 mm unverified exterior scenario for each wall and the axial floor/lid modelling depths. Side-wall outer faces are at ±188 mm X and ±137.5 mm Y in R21, inside the listed 400 × 300 mm plan. Used for the outer fitting placement, shell, cutout and portal. Not a measured dimension, wall thickness, fit bound, clearance pass or interpretation of D-19.",
+      "revision": "2026-12-25"
+    },
+    "external-handoff": {
+      "id": "external-handoff",
+      "kind": "inference",
+      "locator": "requirements/02-hardware-and-dimensions.md:27-32; source/docs/electrical-enclosure.md:35",
+      "note": "The hand-off point, not the measured position, is at the centre of the outermost face of the 100 mm reserve; unknown actual position, envelope, cable length and OD. Model stock/pre-exit 0 are not cut factors. Tool reserve cross-section is the inferred 31.1 mm gland locknut envelope plus 3 mm nominal space on each side (37.1 mm square), not a body or actual worn dimension.",
+      "revision": null
+    },
+    "five-v": {
+      "id": "five-v",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0D3V5FZPT",
+      "note": "MZHOU listing: photos 47×32×17.8, 155 mm to factory connectors, inline red-lead fuse/lever connectors and 18 AWG-like print; 10–72 V main claim; 5 V nominal; no exact output range or single-fault output maximum documented",
+      "revision": null
+    },
+    "five-v-alt": {
+      "id": "five-v-alt",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0D3V5FZPT",
+      "note": "MZHOU listing bullet 3: 10–60 V; variants share page, unit label not recorded",
+      "revision": null
+    },
+    "frames": {
+      "id": "frames",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md:39-51",
+      "note": "Coordinate conventions, sourced datum frames; no imported assembled coordinates",
+      "revision": null
+    },
+    "fuse-temperatures": {
+      "id": "fuse-temperatures",
+      "kind": "inference",
+      "locator": "requirements/06-decisions.md (Protection findings); agent://ProtectionCheck; agent://FuseAndSwitch",
+      "note": "Class loading guidance 75%; approximately 7.0–7.4 A at 50–60 °C is not a documented exact fuse/holder factor or actual measured load.",
+      "revision": null
+    },
+    "geometry-model": {
+      "id": "geometry-model",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md:39-51,117-123",
+      "note": "Part-local conservative envelopes where evidence permits; packing, mapped offsets and allowances are not measured Every part-local finite envelope is a modelling allowance where no corresponding exact measurement is stated.",
+      "revision": null
+    },
+    "gland-geometry": {
+      "id": "gland-geometry",
+      "kind": "inference",
+      "locator": "agent://ConnectorsBars (PG16 table); requirements/02-hardware-and-dimensions.md:16-32",
+      "note": "PG16 family geometry/allowances; flange, bore, locknut/panel fit and clamp stack not exact-part verified",
+      "revision": null
+    },
+    "gland-station-clearance": {
+      "id": "gland-station-clearance",
+      "kind": "inference",
+      "locator": "design/ARCHITECTURE.md §3 Wire gaps and K14; requirements/01-hard-requirements.md#H-53; requirements/03-assumptions-and-unverified.md#A-19",
+      "note": "Only the authored lateral positions of the mandatory straight stations: spread mast neck-data and speaker-minus from ±2.0 to ±2.1 mm laterally; leg square lanes from ±1.6 to ±1.7 mm. This gives ≥0.25 mm using OD upper bounds even where the tips leave the declared bundle lanes. Jacket, gland, pinout, required w straights and routing are unchanged; not evidence of actual gland fit.",
+      "revision": null
+    },
+    "gland-straights": {
+      "id": "gland-straights",
+      "kind": "inference",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-9; agent://ConnectorsBars (PG16 table); design/ARCHITECTURE.md §4",
+      "note": "About the fitting datum, model 30 mm cap outside and the 10 mm zero-wall-reach inner exit before 24 mm relief. Reverse the windows with travel; D-6b supplies surplus. Actual hardware and fit remain unverified.",
+      "revision": null
+    },
+    "gnd-draw": {
+      "id": "gnd-draw",
+      "kind": "manufacturer_drawing",
+      "locator": "https://d2pyqm2yd3fw2i.cloudfront.net/files/resources/dimensioned_drawing/2302.jpg",
+      "note": "Current manufacturer dimension drawing; compare 2006 drawing",
+      "revision": null
+    },
+    "gnd-dxf": {
+      "id": "gnd-dxf",
+      "kind": "manufacturer_drawing",
+      "locator": "https://d2pyqm2yd3fw2i.cloudfront.net/files/resources/product_documents/engineering_drawings/2302.dxf.zip",
+      "note": "Manufacturer catalogue drawing; printed dimensions separate from scaled station estimates",
+      "revision": "2006-06-15 rev 0"
+    },
+    "gnd-spec": {
+      "id": "gnd-spec",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.bluesea.com/products/2302/MaxiBus_250A_Common_BusBar_-_Two_1_4in-20_Studs_and_Twenty_8-32_Screws",
+      "note": "Manufacturer DC specifications; 2302 cover 2716 optional",
+      "revision": null
+    },
+    "heat-plan": {
+      "id": "heat-plan",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md:254-267",
+      "note": "Scoped diagnostic estimates do not substitute for commissioning, bound measurements or approved touch limits Unresolved facts require independent adjudication; no exception is created here.",
+      "revision": null
+    },
+    "hv-draw": {
+      "id": "hv-draw",
+      "kind": "manufacturer_drawing",
+      "locator": "https://d2pyqm2yd3fw2i.cloudfront.net/files/resources/dimensioned_drawing/2307.jpg",
+      "note": "Current manufacturer dimension drawing; compare 2006 drawing",
+      "revision": null
+    },
+    "hv-dxf": {
+      "id": "hv-dxf",
+      "kind": "manufacturer_drawing",
+      "locator": "https://d2pyqm2yd3fw2i.cloudfront.net/files/resources/product_documents/engineering_drawings/2303.dxf.zip",
+      "note": "Manufacturer catalogue drawing; printed dimensions separate from scaled station estimates",
+      "revision": "2006-06-20"
+    },
+    "hv-spec": {
+      "id": "hv-spec",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.bluesea.com/products/2307/Common_150A_BusBar_-_Four_1_4in-20_Studs_with_Cover",
+      "note": "Manufacturer DC specifications",
+      "revision": null
+    },
+    "inherited-audio": {
+      "id": "inherited-audio",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:47; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "DFRobot DFPlayer Mini, instance audio: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-battery": {
+      "id": "inherited-battery",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:81-86; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Ryobi OP40606VNM, instance battery: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-battery-receiver": {
+      "id": "inherited-battery-receiver",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:81-86; design/ADJUDICATION.md#data-rulings (R16); source/docs/parts-list.md:96 (Terrafirma receiver)",
+      "note": "Terrafirma B07J17Z42R, instance battery-receiver: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-box": {
+      "id": "inherited-box",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:17; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Zulkit B09BHVCNWP, instance box: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-branch-block": {
+      "id": "inherited-branch-block",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:43; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Blue Sea Systems 5045, instance branch-block: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-breather": {
+      "id": "inherited-breather",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:19; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "COSIBOA B0C328HWV7, instance breather: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-data-r2": {
+      "id": "inherited-data-r2",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:44,60-61; design/ADJUDICATION.md#data-rulings (R16); source/docs/wiring.md:62-115",
+      "note": "ELEGOO B072BL2VX1, instance data-r2: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-data-r3": {
+      "id": "inherited-data-r3",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:44,60-61; design/ADJUDICATION.md#data-rulings (R16); source/docs/wiring.md:62-115",
+      "note": "ELEGOO B072BL2VX1, instance data-r3: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-data-r4": {
+      "id": "inherited-data-r4",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:44,60-61; design/ADJUDICATION.md#data-rulings (R16); source/docs/wiring.md:62-115",
+      "note": "ELEGOO B072BL2VX1, instance data-r4: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-data-r5": {
+      "id": "inherited-data-r5",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:44,60-61; design/ADJUDICATION.md#data-rulings (R16); source/docs/wiring.md:62-115",
+      "note": "ELEGOO B072BL2VX1, instance data-r5: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-divider-r10k": {
+      "id": "inherited-divider-r10k",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:44,60-61; design/ADJUDICATION.md#data-rulings (R16); source/docs/wiring.md:62-115",
+      "note": "ELEGOO B072BL2VX1, instance divider-r10k: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-divider-r22k": {
+      "id": "inherited-divider-r22k",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:44,60-61; design/ADJUDICATION.md#data-rulings (R16); source/docs/wiring.md:62-115",
+      "note": "ELEGOO B072BL2VX1, instance divider-r22k: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-five": {
+      "id": "inherited-five",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:42; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "MZHOU 10-72V to 5V5A 2S, instance five: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-five-inline-fuse": {
+      "id": "inherited-five-inline-fuse",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:42; design/ADJUDICATION.md#data-rulings (R16); design/ARCHITECTURE.md (catalogue 5 V factory hardware); source/docs/parts-list.md:86",
+      "note": "documented inherited class, instance five-inline-fuse: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-gnd": {
+      "id": "inherited-gnd",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:36; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Blue Sea Systems 2302, instance gnd: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-hv": {
+      "id": "inherited-hv",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:37; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Blue Sea Systems 2307, instance hv: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-nano": {
+      "id": "inherited-nano",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:45; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Arduino ABX00083, instance nano: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-nine": {
+      "id": "inherited-nine",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:41; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Generic B0G5L9M261, instance nine: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-pcb": {
+      "id": "inherited-pcb",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:44; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "documented inherited class, instance pcb: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-shifter-1": {
+      "id": "inherited-shifter-1",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:46; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Adafruit 74AHCT125, instance shifter-1: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-shifter-2": {
+      "id": "inherited-shifter-2",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:46; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Texas Instruments SN74AHCT125N, instance shifter-2: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inherited-strap-buttons": {
+      "id": "inherited-strap-buttons",
+      "kind": "project_document",
+      "locator": "requirements/01-hard-requirements.md#H-1; requirements/02-hardware-and-dimensions.md:24; design/ADJUDICATION.md#data-rulings (R16)",
+      "note": "Gebildet B0B8Z14K3T, instance strap-buttons: continued inherited hardware, not new approval, identity verification or build authorisation.",
+      "revision": null
+    },
+    "inner-datum-allowance": {
+      "id": "inner-datum-allowance",
+      "kind": "inference",
+      "locator": "design/ARCHITECTURE.md §3 K16; design/ADJUDICATION.md K16; Zulkit nominal 383 × 283 mm inner rim and supplied 364 × 263 mm plate (zulkit-panel-drawing)",
+      "note": "Plate-based modeled inner planes are ±182 and ±131.5 mm versus ±191.5 and ±141.5 mm on the older nominal rim datum: differences 9.5 mm on X and 10.0 mm on Y. Take the larger 10.0 mm once on wall-origin unfused and mast-clamp limits. This is a design allowance from provisional geometry, not a verified bound on the real wall or a measured cable length.",
+      "revision": null
+    },
+    "klkd": {
+      "id": "klkd",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.littelfuse.com/assetdocs/klkd-datasheet?assetguid=7b52eebb-c7cc-43df-a8da-9682a338e0f6",
+      "note": "pp. 2, 4, 5: interrupting ratings by UL regime; 10 A size, cold resistance, heat loss and average I²t do not demonstrate selectivity",
+      "revision": "2025-05-29"
+    },
+    "legacy-sense-colour": {
+      "id": "legacy-sense-colour",
+      "kind": "inference",
+      "locator": "source/docs/diagrams/layout_search.py:93; source/docs/wiring.md:105-115",
+      "note": "Orange indicates the A3 sense run in the inherited schedule; D-3 approves the resistor and its location, not a measured insulation color.",
+      "revision": null
+    },
+    "legacy-wire-colours": {
+      "id": "legacy-wire-colours",
+      "kind": "inference",
+      "locator": "source/docs/diagrams/layout_search.py:83-117; requirements/01-hard-requirements.md#H-34",
+      "note": "Logical schedule is incorporated, not physical hardware or drawing colors. M.GREY on the ungrounded SPK pair is a provisional design color; M.BLUE for USB is drawing color, not evidence of a jacket color.",
+      "revision": null
+    },
+    "logic-breakout": {
+      "id": "logic-breakout",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B00XW2L39K",
+      "note": "Adafruit AHCT125 breakout record; exact package and installed board size need confirmation",
+      "revision": null
+    },
+    "logic-dip": {
+      "id": "logic-dip",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0GHN5GY56",
+      "note": "SN74AHCT125N DIP-14 candidate documented for second device; exact selection/identity not measured",
+      "revision": null
+    },
+    "logical-build": {
+      "id": "logical-build",
+      "kind": "inference",
+      "locator": "requirements/01-hard-requirements.md#H-34; source/docs/diagrams/layout_search.py:72-117",
+      "note": "Logical topology only; no archived placement, port assignment, or coordinates imported",
+      "revision": null
+    },
+    "lpsm": {
+      "id": "lpsm",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.littelfuse.com/assetdocs/lpsm-datasheet?assetguid=58da1687-2914-4d6c-b216-ae55fc663008",
+      "note": "pp. 2–3: 600 V AC/DC, 30 A, Class B/C Cu 8–14 AWG and body envelope; fine-strand and ferrule not established",
+      "revision": "2022-08-26"
+    },
+    "nano": {
+      "id": "nano",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0C947BHK5",
+      "note": "Arduino ABX00083 with headers, USB-C",
+      "revision": null
+    },
+    "needs-measurement": {
+      "id": "needs-measurement",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md:98-123,374-380",
+      "note": "Unverified physical dimensions, installation and service must not certify geometry Unresolved facts require independent adjudication; no exception is created here.",
+      "revision": null
+    },
+    "nine-in-gauge": {
+      "id": "nine-in-gauge",
+      "kind": "inference",
+      "locator": "agent://PowerParts §3",
+      "note": "9 V input factory lead OD/gauge and wire insulation unidentified; schedule extension remains 16 AWG.",
+      "revision": null
+    },
+    "nine-local-geometry": {
+      "id": "nine-local-geometry",
+      "kind": "project_document",
+      "locator": "requirements/02-hardware-and-dimensions.md:42; requirements/03-assumptions-and-unverified.md#A-10; source/docs/diagrams/layout_search.py:202-203",
+      "note": "R10 retains part-local 20/26/32/38 mm lateral stations and 10 mm lead height, transformed into a centred datum. No enclosure placement is imported; actual positions unknown.",
+      "revision": null
+    },
+    "nine-missing": {
+      "id": "nine-missing",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0G5L9M261",
+      "note": "Listing no longer retrievable; not voltage evidence",
+      "revision": null
+    },
+    "nine-out-gauge": {
+      "id": "nine-out-gauge",
+      "kind": "inference",
+      "locator": "agent://PowerParts §3",
+      "note": "9 V output factory lead OD/gauge and insulation unidentified; schedule extension remains 22 AWG.",
+      "revision": null
+    },
+    "nine-record": {
+      "id": "nine-record",
+      "kind": "project_document",
+      "locator": "source/docs/parts-list.md:19",
+      "note": "Only source for the 11–90 V and 1 A option; sibling 8–40 V is not the intended item; 9 V nominal only, no output tolerance or single-fault output maximum stated",
+      "revision": null
+    },
+    "nine-size": {
+      "id": "nine-size",
+      "kind": "project_document",
+      "locator": "source/docs/parts-list.md:85",
+      "note": "Unverified 58×25×20 envelope from U8; part not ordered",
+      "revision": null
+    },
+    "noctua-example": {
+      "id": "noctua-example",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.noctua.at/en/products/nf-a4x10-5v/specifications",
+      "note": "Unselected fan sizing comparator, not installed exact model",
+      "revision": null
+    },
+    "old-model-facts": {
+      "id": "old-model-facts",
+      "kind": "inference",
+      "locator": "source/docs/diagrams/layout_search.py:72-117; requirements/01-hard-requirements.md#H-34; requirements/03-assumptions-and-unverified.md",
+      "note": "Historical A-3/A-5–A-15/A-18–A-23 seed only stated clean modelling allowances, not positions. H-34 incorporates logical SCHEDULE only; D-1 confirms R1/R3/R5 and 178 mm, D-2 external LVD, D-3 R4; D-6b supersedes old surplus, D-16 only sets provisional loop box. C6 label supplies no active fact.",
+      "revision": null
+    },
+    "pan-head-no8-proxy": {
+      "id": "pan-head-no8-proxy",
+      "kind": "retail",
+      "locator": "https://www.aftfasteners.com/content/Brochures/Pan%20Head%20Machine%20Screw%20Dimensions%20_%20AFT%20Fasteners.pdf#page=1 (row 8); https://shorpioen.com/content/Machinepancombo.pdf (row 8, ASME B18.6.3 table)",
+      "note": "Distributor tables, not a standards text. Row 8 recessed Phillips pan head max diameter 0.322 in (8.179 mm rounded outward), max height 0.115 in (2.921 mm), read 2026-12-25. Model the head on the existing unverified driver-mouth plane; installed head position, screw length, shank exposure and tool shaft not established; no screw chosen. Driver clearance radius ≥ head radius for removal and corridor extends to the modeled open rim, not proof of tool reach.",
+      "revision": "AFT Fasteners (c) 2021"
+    },
+    "pcb-doc": {
+      "id": "pcb-doc",
+      "kind": "project_document",
+      "locator": "source/docs/parts-list.md:127-162; source/docs/wiring.md:62-115",
+      "note": "Perfboard component families; internal 22 AWG may be solid, harness silicone stranded",
+      "revision": null
+    },
+    "pg16": {
+      "id": "pg16",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0FC2Z2NTR",
+      "note": "Anyinn PG16 table: 22.5 mm thread OD, 10 mm thread length, 8.5–14 mm clamp, listed IP68",
+      "revision": null
+    },
+    "pg16-size-table": {
+      "id": "pg16-size-table",
+      "kind": "retail",
+      "locator": "https://m.media-amazon.com/images/I/714-PiAjU8L._AC_SL1500_.jpg",
+      "note": "PG16 22.5 mm thread OD, 10 mm thread length and 8.5–14 mm cable clamp. No dimensioned thread start, washer or locknut fit.",
+      "revision": null
+    },
+    "pin16": {
+      "id": "pin16",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=0460-202-16XX&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=0460-202-16141",
+      "note": "TE figure and table for exact ordered component; dimensional scope only",
+      "revision": "C1"
+    },
+    "pin16-page": {
+      "id": "pin16-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-0460-202-16141.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "power-budget": {
+      "id": "power-budget",
+      "kind": "project_document",
+      "locator": "source/docs/power-budget.md:13-55",
+      "note": "Earlier 9.1 A at 27 V, efficiency 0.9 and study loads are historical, not permitted current or temperature bounds",
+      "revision": null
+    },
+    "terminal-current-open": {
+      "id": "terminal-current-open",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md#electrical-and-thermal-evidence-gates",
+      "note": "No part chosen; modelled terminal shapes do not establish allowable current for the installed lug, ferrule, connector or solder joint.",
+      "revision": null
+    },
+    "protection-maker-open": {
+      "id": "protection-maker-open",
+      "kind": "project_document",
+      "locator": "requirements/06-decisions.md#protection-findings-for-n1-and-n5-provisional; design/ARCHITECTURE.md#electrical-and-thermal-evidence-gates",
+      "note": "Exact AM1 DC make and nuisance envelopes, KLKD latest clearing and AM1 earliest operation over the applicable fault range, installed branch fuse DC breaking limits, and LPSM holder continuous limits at closed-box temperature are not established. Generic or average curves, fuse-block current ratings and holder nameplate current do not close those gaps.",
+      "revision": null
+    },
+    "protection-method": {
+      "id": "protection-method",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md:192-255",
+      "note": "Requirements are not product ratings; exact measured evidence required for fault, loading, inrush and selectivity",
+      "revision": null
+    },
+    "protection-study": {
+      "id": "protection-study",
+      "kind": "inference",
+      "locator": "agent://ProtectionCheck (coordination and inrush); agent://FuseAndSwitch §1; requirements/06-decisions.md (Protection findings)",
+      "note": "Sensitivity study only: 500–5000 µF, 0.05–0.3 Ω sweep; average curves/crossover do not establish fault, inrush or clearing bounds Unresolved facts require independent adjudication; no exception is created here.",
+      "revision": null
+    },
+    "rail-class": {
+      "id": "rail-class",
+      "kind": "inference",
+      "locator": "agent://FuseAndSwitch §2; requirements/06-decisions.md#D-8",
+      "note": "35 mm seat width from LPSM drawing; provisional 7.5 mm standoff and 70 mm rail length; actual rail model, hole pattern and attachments unknown",
+      "revision": null
+    },
+    "read-label": {
+      "id": "read-label",
+      "kind": "inference",
+      "locator": "agent://InputVoltageCheck; requirements/06-decisions.md (H-38 input voltage)",
+      "note": "Selected model is not a received label reading. WG mismatch still fails; exact rating conformance is blocked by a missing identity or rating where no documented mismatch is already known.",
+      "revision": null
+    },
+    "requirements-deltas": {
+      "id": "requirements-deltas",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md §§2,5,7; requirements/06-decisions.md",
+      "note": "R1 no fuse-output join or DT8 shield, D-2 only external LVD, D-8 no MIDI, D-10 no lid spreader or riser, D-11 no N-seal or 14 AWG kit, D-12 no H-38 rating pass, D-14 no USB gland, D-18 no wing reserve.",
+      "revision": null
+    },
+    "res-kit": {
+      "id": "res-kit",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B072BL2VX1",
+      "note": "ELEGOO 1% metal-film kit; actual installed bands/value/tolerance not inspected",
+      "revision": null
+    },
+    "ring-large-te": {
+      "id": "ring-large-te",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=35110&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=35110",
+      "note": "TE candidate ring drawing; dimensional sizing only, not a selected fit; STEP OD nominal without published tolerance Candidate insulation minimum may exceed the full spool interval; do not assert exact compatibility.",
+      "revision": "K6"
+    },
+    "ring-large-te-page": {
+      "id": "ring-large-te-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-35110.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "ring-mid-te": {
+      "id": "ring-mid-te",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=320565&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=320565",
+      "note": "TE candidate ring drawing; dimensional sizing only, not a selected fit; STEP OD nominal without published tolerance Candidate insulation minimum may exceed the full spool interval; do not assert exact compatibility.",
+      "revision": "H"
+    },
+    "ring-mid-te-page": {
+      "id": "ring-mid-te-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-320565.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "ring-quarter16-ref": {
+      "id": "ring-quarter16-ref",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=321045&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=321045",
+      "note": "TE candidate 16 AWG 1/4 inch ring; 11.91 mm tongue, 21.36 mm reach; 2.92 mm minimum insulation excludes low supplier tolerance, not selected",
+      "revision": "H6"
+    },
+    "ring-quarter16-ref-page": {
+      "id": "ring-quarter16-ref-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-321045.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "ring-small-te": {
+      "id": "ring-small-te",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=31890&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=31890",
+      "note": "TE candidate ring drawing; dimensional sizing only, not a selected fit; STEP OD nominal without published tolerance Candidate insulation minimum may exceed the full spool interval; do not assert exact compatibility.",
+      "revision": "V6"
+    },
+    "ring-small-te-page": {
+      "id": "ring-small-te-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-31890.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "ring-switch-te": {
+      "id": "ring-switch-te",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=35109&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=35109",
+      "note": "TE candidate ring drawing; dimensional sizing only, not a selected fit; STEP OD nominal without published tolerance Candidate insulation minimum may exceed the full spool interval; do not assert exact compatibility.",
+      "revision": "S9"
+    },
+    "ring-switch-te-page": {
+      "id": "ring-switch-te-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-35109.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "ring-ten16-ref": {
+      "id": "ring-ten16-ref",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=36160&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=36160",
+      "note": "TE candidate 16 AWG #10 ring; 8.71 mm tongue, 17.40 mm reach; 2.92 mm minimum insulation excludes low supplier tolerance, not selected",
+      "revision": "P2"
+    },
+    "ring-ten16-ref-page": {
+      "id": "ring-ten16-ref-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-36160.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "rnf100-size": {
+      "id": "rnf100-size",
+      "kind": "manufacturer_drawing",
+      "locator": "https://docs.rs-online.com/2a63/A700000007306057.pdf#page=1",
+      "note": "TE RNF-100 (EMEA) drawing: 1/8 recovered ID 1.6 mm maximum and wall 0.50 ±0.10 mm. Example sleeve only, not selected.",
+      "revision": "A (2020)"
+    },
+    "ryobi-charger": {
+      "id": "ryobi-charger",
+      "kind": "manufacturer_spec",
+      "locator": "https://556aa8d9de68ea9c4f29-0a8acad11a4df5016d26cc39a7429843.ssl.cf1.rackcdn.com/2/OP406_140437001_943_trilingual_03.pdf",
+      "note": "OP406 16-page manual; no output voltage",
+      "revision": "August 2020"
+    },
+    "schema": {
+      "id": "schema",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md:53-93",
+      "note": "Model topology, assembly states, object reference and applicability conventions",
+      "revision": null
+    },
+    "sense-high-side": {
+      "id": "sense-high-side",
+      "kind": "project_document",
+      "locator": "requirements/06-decisions.md#D-3; requirements/01-hard-requirements.md#H-3; requirements/02-hardware-and-dimensions.md:78; source/docs/wiring.md:99-113",
+      "note": "470 kΩ high side lands at a selectable HV+ stud inside its lug shrink; do not predetermine a stud or treat the resistor as a copper short. Terminals a/b are represented by the resistor landing and internal resistor edge; a ring stack is a selectable joint, not a fabricated wire segment.",
+      "revision": null
+    },
+    "sense-sleeved-envelope": {
+      "id": "sense-sleeved-envelope",
+      "kind": "inference",
+      "locator": "requirements/06-decisions.md D-3; YAGEO axial-mf-25-size and TE rnf100-size package examples",
+      "note": "No resistor has been chosen beyond 470 kΩ (D-3). The 12 mm long insulated proxy requires sleeved diameter ≤3.7 mm at the HV stud. YAGEO MFR25S maximum body diameter 2.1 plus 2 × 0.6 mm sleeve wall gives 3.3 mm (nominal clearance 0.45 mm to the unverified cover underside). Regular MFR-25 2.6 plus 1.2 gives 3.8 mm, exceeding the modeled limit and overlapping the cover proxy by 0.05 mm. The 12 mm includes leads under sleeve; not maker body length. The nominal termination gap is small: check the real sleeved resistor and lug stack against the actual cover before relying on it. No resistor, sleeve or actual fit is established.",
+      "revision": null
+    },
+    "service-model": {
+      "id": "service-model",
+      "kind": "inference",
+      "locator": "source/docs/electrical-enclosure.md:33-55; requirements/02-hardware-and-dimensions.md:27-32; requirements/03-assumptions-and-unverified.md#A-15",
+      "note": "Provisional service zones and local approach envelopes; path, tool size, actual travel and worn fit remain unverified",
+      "revision": null
+    },
+    "sino-pg16": {
+      "id": "sino-pg16",
+      "kind": "manufacturer_spec",
+      "locator": "http://sinoconnector.com/product_read.asp?id=73&sid=43",
+      "note": "Other maker class only: 22.7 panel hole, 27 spanner and 30 exterior height",
+      "revision": null
+    },
+    "socket16": {
+      "id": "socket16",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=0462-201-16XX&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=0462-201-16141",
+      "note": "TE figure and table for exact ordered component; dimensional scope only",
+      "revision": "B1"
+    },
+    "socket16-page": {
+      "id": "socket16-page",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-0462-201-16141.html",
+      "note": "TE exact component product page",
+      "revision": null
+    },
+    "splice-model": {
+      "id": "splice-model",
+      "kind": "inference",
+      "locator": "requirements/06-decisions.md#D-15; requirements/02-hardware-and-dimensions.md (termination sizes)",
+      "note": "Provisional sealed butt-crimp class; 42 mm overall and up to 8 mm sleeve are modelling bounds, not a product specification; actual gauge/seal fit unknown",
+      "revision": null
+    },
+    "te-114017-ZZ": {
+      "id": "te-114017-ZZ",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-114017-ZZ.html",
+      "note": "TE exact component product page; do not infer plug assignment to unresolved cavity",
+      "revision": null
+    },
+    "te-W6P": {
+      "id": "te-W6P",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-W6P.html",
+      "note": "TE exact component product page; do not infer plug assignment to unresolved cavity",
+      "revision": null
+    },
+    "te-W6S": {
+      "id": "te-W6S",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-W6S.html",
+      "note": "TE exact component product page; do not infer plug assignment to unresolved cavity",
+      "revision": null
+    },
+    "te-W8P": {
+      "id": "te-W8P",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-W8P.html",
+      "note": "TE exact component product page; do not infer plug assignment to unresolved cavity",
+      "revision": null
+    },
+    "te-W8S": {
+      "id": "te-W8S",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.te.com/en/product-W8S.html",
+      "note": "TE exact component product page; do not infer plug assignment to unresolved cavity",
+      "revision": null
+    },
+    "tool-corridor-rim": {
+      "id": "tool-corridor-rim",
+      "kind": "inference",
+      "locator": "requirements/01-hard-requirements.md#H-44; design/ARCHITECTURE.md §5 V-7 tool paths and §3 mounting datums",
+      "note": "Model the clear axial driver corridor to the open rim at z=118 mm, per V-7. This is a required empty path, not the actual tool length or observed removal travel. Retain the authored lower point, radius, axis and service travel; extend only the upper endpoint, in the fixed mount frame.",
+      "revision": null
+    },
+    "tool-model": {
+      "id": "tool-model",
+      "kind": "inference",
+      "locator": "requirements/03-assumptions-and-unverified.md#A-14; design/ARCHITECTURE.md:60-64",
+      "note": "Provisional access column starts at fastener head; clear-to-rim rule extends it along its stated approach axis",
+      "revision": null
+    },
+    "touch-area": {
+      "id": "touch-area",
+      "kind": "retail",
+      "locator": "https://siliconmeetscode.com/iso-13732-1-summary.pdf?v=5f86b400",
+      "note": "Threshold applicability limited below roughly 10% skin contact; backpack contact unmeasured",
+      "revision": null
+    },
+    "touch-cenelec": {
+      "id": "touch-cenelec",
+      "kind": "manufacturer_spec",
+      "locator": "https://boss.cenelec.eu/media/Guides/CLC/29_cenelecguide29.pdf",
+      "note": "Contact duration and material specific candidate burn thresholds, not design limits",
+      "revision": null
+    },
+    "touch-iso": {
+      "id": "touch-iso",
+      "kind": "manufacturer_spec",
+      "locator": "https://standards.iteh.ai/catalog/standards/cen/1ead613c-b9ee-45c1-9317-aa909f44525a/en-iso-13732-1-2008",
+      "note": "Reference burn thresholds, not approved wearable safe-touch criteria",
+      "revision": "2008"
+    },
+    "usb-panel": {
+      "id": "usb-panel",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B09QLR3ZG6",
+      "note": "ANMBEST USB-C capped panel socket; exact dimensions and cable not verified",
+      "revision": null
+    },
+    "usb-panel-alternatives": {
+      "id": "usb-panel-alternatives",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B09QLR3ZG6",
+      "note": "Spec table 2.0–10 mm; description lists 0.3–7 mm for through-hole type. The project accepted range is unknown; the overlap is diagnostic only.",
+      "revision": null
+    },
+    "usb-panel-drawing": {
+      "id": "usb-panel-drawing",
+      "kind": "retail",
+      "locator": "https://m.media-amazon.com/images/I/51-xQ3oICvL._AC_SL1001_.jpg",
+      "note": "ANMBEST B09QLR3ZG6: listed D-hole Ø24.3, flat +10.65 from centre; 13 mm section and 9 mm barrel behind flange. No nut or gasket thickness shown.",
+      "revision": null
+    },
+    "usb-wire": {
+      "id": "usb-wire",
+      "kind": "project_document",
+      "locator": "source/docs/parts-list.md:57,117",
+      "note": "USB-C data lead, separate panel socket; actual free length and exact retained connector scheme unverified",
+      "revision": null
+    },
+    "wg-draw": {
+      "id": "wg-draw",
+      "kind": "manufacturer_drawing",
+      "locator": "https://www.powerhome.com/images/uploaded/Product/18v-40v-to-24v-10a-dc-dc-boost-buck-converter-user-manual.pdf#page=6",
+      "note": "74×74×32 body, 65.1-centred Ø5.3 ears, one grommet; output order viewed from potted face",
+      "revision": "PDF modified 2025-06-09"
+    },
+    "wg-leads": {
+      "id": "wg-leads",
+      "kind": "user_statement",
+      "locator": "requirements/06-decisions.md#answers-to-n1n5 (N4, 2026-12-24)",
+      "note": "2026-12-24 user, N4: \"No flat metal face, 5 inches\"; 127 mm provisionally applies to each WG lead. Endpoints and application to each lead unverified.",
+      "revision": "2026-12-24"
+    },
+    "wg-manual": {
+      "id": "wg-manual",
+      "kind": "manufacturer_spec",
+      "locator": "https://www.powerhome.com/images/uploaded/Product/18v-40v-to-24v-10a-dc-dc-boost-buck-converter-user-manual.pdf#page=2",
+      "note": "pp. 1–3, 5: 18–40 operating; 45 continuous separate; test Ta=25 °C, airflow 1 m/s, Vin=Vout=24 V unless stated; 12/14 AWG minimum; 21–24 A hiccup only Vin=24 V",
+      "revision": "PDF modified 2025-06-09"
+    },
+    "wg-oem": {
+      "id": "wg-oem",
+      "kind": "manufacturer_spec",
+      "locator": "https://proa2427b-pic7.websiteonline.cn/upload/WG18-40S2420.pdf#page=2",
+      "note": "Shenzhen Wengao Electronic Co., Ltd. OEM model evidence, identity does not establish received unit",
+      "revision": "PDF created 2021-12-28"
+    },
+    "wg-reported-brand": {
+      "id": "wg-reported-brand",
+      "kind": "user_statement",
+      "locator": "requirements/06-decisions.md#layout-rules-from-the-corrected-form-24-dec-2026-layout-only (wg_label, 2026-12-24)",
+      "note": "User wrote: \"SLMLSGB, 45V max continuous. Unit label unknown.\" Brand only; exact received unit not identified.",
+      "revision": "2026-12-24"
+    },
+    "wg-unit": {
+      "id": "wg-unit",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0FLJSTJ3S",
+      "note": "Listed SLMLSGB; listing photo RCNUN WG18-40S2420; received unit label unknown",
+      "revision": null
+    },
+    "wing-absence": {
+      "id": "wing-absence",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md:378",
+      "note": "No future wing reserve or penetration represented",
+      "revision": null
+    },
+    "wire16-list": {
+      "id": "wire16-list",
+      "kind": "retail",
+      "locator": "https://bntechgo.com/16-awg-silicone-wire-stranded-tinned-copper-wire-1-feet-11-colors-optional/",
+      "note": "BNTECHGO listed 3.0 ±0.1 mm (2.90–3.10), separate from D-11 clipped model",
+      "revision": null
+    },
+    "wire20-list": {
+      "id": "wire20-list",
+      "kind": "retail",
+      "locator": "https://bntechgo.com/20-awg-silicone-wire-stranded-tinned-copper-wire-1-feet-11-colors-optional/",
+      "note": "BNTECHGO listed 1.8 ±0.1 mm in DTSealParts; A-3 allowance is 1.9",
+      "revision": null
+    },
+    "wiring-doc": {
+      "id": "wiring-doc",
+      "kind": "project_document",
+      "locator": "source/docs/wiring.md:27-115,170-288",
+      "note": "Conductor colors, Nano pin map, routing-independent signal netlist, divider and branch endpoints",
+      "revision": null
+    },
+    "worn-measure": {
+      "id": "worn-measure",
+      "kind": "inference",
+      "locator": "requirements/01-hard-requirements.md#H-14; source/docs/ryobi-battery.md:17-44",
+      "note": "No measured backpack rails, straps, receiver stack, retention sweep, fit, or wearer contact; symbolic axes define orientation only",
+      "revision": null
+    },
+    "zero_wall_reach": {
+      "id": "zero_wall_reach",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R5); design/ARCHITECTURE.md §3 Bearing transform",
+      "note": "Interior t=0 model only: PG16 and breather reach 10 mm; USB reaches 22.00 mm. Not an installed interior envelope or upper bound on retained hardware.",
+      "revision": "2026-12-25"
+    },
+    "zulkit": {
+      "id": "zulkit",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B09BHVCNWP",
+      "note": "Title IP65, 400×300×180 (allowable error 2 mm); description IP67",
+      "revision": null
+    },
+    "zulkit-envelope-conflict": {
+      "id": "zulkit-envelope-conflict",
+      "kind": "inference",
+      "locator": "agent://ConnectorsBars (Zulkit); design/ARCHITECTURE.md §2",
+      "note": "400×300×180 fixed nominal design versus retail drawing 398×298 in plan. Containment uses separate provisional inner cells, not the footprint discrepancy.",
+      "revision": null
+    },
+    "zulkit-image": {
+      "id": "zulkit-image",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B09BHVCNWP (500 px dimension drawing and listing photos)",
+      "note": "398×298 drawing exterior; 383×283 inner rim, base 118/lid 47, plate 364×263×3.5, unlabelled 355×255 and 350×250 Wall thickness not established; see zulkit-panel-drawing.",
+      "revision": null
+    },
+    "zulkit-long-wall-chain": {
+      "id": "zulkit-long-wall-chain",
+      "kind": "inference",
+      "locator": "https://m.media-amazon.com/images/I/61yRn10tYNL._SL1200_.jpg",
+      "note": "Long-wall arithmetic gives 6.0 mm from two listed endpoints; the drawing is not an exact wall measurement or thickness bound.",
+      "revision": null
+    },
+    "zulkit-panel-drawing": {
+      "id": "zulkit-panel-drawing",
+      "kind": "retail",
+      "locator": "https://m.media-amazon.com/images/I/61yRn10tYNL._SL1200_.jpg",
+      "note": "Reviewed 2026-12-25 by GlandFit: unlocated 4.3 mm note; 6.0 mm only the long wall arithmetic (295−283)/2; short walls not dimensioned and lid/floor ambiguous. No thickness established; alternatives not a range.",
+      "revision": null
+    },
+    "zulkit-thickness-note": {
+      "id": "zulkit-thickness-note",
+      "kind": "retail",
+      "locator": "https://m.media-amazon.com/images/I/61yRn10tYNL._SL1200_.jpg",
+      "note": "Unlocated free-text 4.3 mm note; no leader establishes its substrate or location.",
+      "revision": null
+    },
+    "D-20": {
+      "id": "D-20",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-20",
+      "note": "User decided. DT 6 pin 6 is empty: no wire, and a sealing plug in both connector halves, the same as pin 5. The plug is the one of D-11, TE Connectivity 114017-ZZ. No DT 6 kit or leg harness existed when it was decided; layout only",
+      "revision": "2026-12-26"
+    },
+    "data-r27": {
+      "id": "data-r27",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R27)",
+      "note": "The converter's fan belongs to the cooling set and stands on the aluminium spreader once that is fitted: 3 mm higher, its top at most 45.5 mm above the plate, inside the 55 mm inlet space that is kept free anyway. So the fan may stand in the space reserved for the spreader. Inference, not a measured fit; every other part stays out.",
+      "revision": "2026-12-26"
+    },
+    "D-21": {
+      "id": "D-21",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-21",
+      "note": "User decided. The space kept free for a possible aluminium spreader under the 24 V converter is a T: under the fan inlet, the converter and the air outlet (184 x 74 mm) and under the converter's own wires (50 x 39 mm), 3 mm thick, 156 cm2. It replaces the 184 x 123 mm rectangle, which was the tool's assumption for D-10; layout only",
+      "revision": "2026-12-26"
+    },
+    "D-22": {
+      "id": "D-22",
+      "kind": "decision",
+      "locator": "requirements/06-decisions.md#D-22",
+      "note": "User decided. The two factory lever connectors of the 5 V converter are removed; its leads are connected directly or with sealed crimp splices as in D-15, each placed and counted. The inline fuse stays; it may sit on the plate or on an inner side wall. The user confirmed on his own unit that all four leads leave on the same long side. No approval to cut anything; layout only",
+      "revision": "2026-12-26"
+    },
+    "five-photo": {
+      "id": "five-photo",
+      "kind": "retail",
+      "locator": "https://www.amazon.com/dp/B0D3V5FZPT (images 614ITX2fD2L, 41o1XwLcE3L, 41pNiFTWGBL, read 2026-12-26)",
+      "note": "Measured in the shop photos with the listed 47 mm body and 155 mm lead as scale: leads leave the long side in two pairs near its corners, about 11.8 and 17.4 mm from the middle and about 2.5 mm below the label face; order on the label IN + - , - + OUT; ears reach 8 mm beyond the body at both ends; blade fuse holder with cap in the red lead, about 48 x 18 x 40 mm, after about 71 mm of wire, with about 37 mm of wire behind it. Photos, not measurements: check on the unit",
+      "revision": null
+    },
+    "data-r31": {
+      "id": "data-r31",
+      "kind": "project_document",
+      "locator": "design/ARCHITECTURE.md K34; requirements/06-decisions.md R31",
+      "note": "A maker's converter lead may be the whole wire if its own gauge is protected by the fuse ahead",
+      "revision": "2026-12-26"
+    },
+    "data-r32": {
+      "id": "data-r32",
+      "kind": "project_document",
+      "locator": "design/ADJUDICATION.md#data-rulings (R32)",
+      "note": "The inline fuse holder of the 5 V converter is held flat against an inner side wall by an adhesive clip with a 3 mm foot of 20 x 13 mm, cap up, no hole (D-22 allows plate or wall). The clip has not been chosen; our own inference",
+      "revision": "2026-12-26"
+    }
+  }
+}

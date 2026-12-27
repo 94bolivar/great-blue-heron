@@ -1,0 +1,2212 @@
+{
+ "layout_sha256": "55cb499abbb3d019a86582811d7f8b9f5507e0981351f60e4ba7533170bdd105",
+ "coverage": {
+  "wires": [
+   [
+    "audio-star-return",
+    0
+   ],
+   [
+    "bat-fuse",
+    0
+   ],
+   [
+    "bat-lvd",
+    0
+   ],
+   [
+    "branch-body",
+    0
+   ],
+   [
+    "branch-leg-l",
+    0
+   ],
+   [
+    "branch-leg-r",
+    0
+   ],
+   [
+    "branch-neck-head",
+    0
+   ],
+   [
+    "fan-return",
+    0
+   ],
+   [
+    "fan-supply",
+    0
+   ],
+   [
+    "five-input-protected",
+    0
+   ],
+   [
+    "five-input-protected",
+    1
+   ],
+   [
+    "five-input-return",
+    0
+   ],
+   [
+    "five-input-return",
+    1
+   ],
+   [
+    "five-logic",
+    0
+   ],
+   [
+    "five-logic",
+    1
+   ],
+   [
+    "five-output-return",
+    0
+   ],
+   [
+    "five-output-return",
+    1
+   ],
+   [
+    "fuse-switch",
+    0
+   ],
+   [
+    "hv-five",
+    0
+   ],
+   [
+    "hv-five",
+    1
+   ],
+   [
+    "hv-nine",
+    0
+   ],
+   [
+    "hv-nine",
+    1
+   ],
+   [
+    "hv-sense",
+    0
+   ],
+   [
+    "hv-wg",
+    0
+   ],
+   [
+    "hv-wg",
+    1
+   ],
+   [
+    "leg-data",
+    0
+   ],
+   [
+    "leg-return",
+    0
+   ],
+   [
+    "logic-star-return",
+    0
+   ],
+   [
+    "lvd-gnd",
+    0
+   ],
+   [
+    "lvd-hv",
+    0
+   ],
+   [
+    "mast-body-data",
+    0
+   ],
+   [
+    "mast-head-data",
+    0
+   ],
+   [
+    "mast-neck-data",
+    0
+   ],
+   [
+    "mast-return",
+    0
+   ],
+   [
+    "mast-spk-minus",
+    0
+   ],
+   [
+    "mast-spk-plus",
+    0
+   ],
+   [
+    "nano-star-return",
+    0
+   ],
+   [
+    "nine-input-return",
+    0
+   ],
+   [
+    "nine-input-return",
+    1
+   ],
+   [
+    "nine-output-return",
+    0
+   ],
+   [
+    "nine-output-return",
+    1
+   ],
+   [
+    "nine-vin",
+    0
+   ],
+   [
+    "nine-vin",
+    1
+   ],
+   [
+    "strap-common",
+    0
+   ],
+   [
+    "strap-d10",
+    0
+   ],
+   [
+    "strap-d11",
+    0
+   ],
+   [
+    "strap-d6",
+    0
+   ],
+   [
+    "strap-d7",
+    0
+   ],
+   [
+    "switch-lvd",
+    0
+   ],
+   [
+    "usb-data",
+    0
+   ],
+   [
+    "wg-block",
+    0
+   ],
+   [
+    "wg-block",
+    1
+   ],
+   [
+    "wg-input-return",
+    0
+   ],
+   [
+    "wg-input-return",
+    1
+   ],
+   [
+    "wg-output-return",
+    0
+   ],
+   [
+    "wg-output-return",
+    1
+   ]
+  ],
+  "parts": [
+   "audio",
+   "bat",
+   "box",
+   "branch-block",
+   "breather",
+   "data-r2",
+   "data-r3",
+   "data-r4",
+   "data-r5",
+   "divider-r10k",
+   "divider-r22k",
+   "dt6p",
+   "dt6p-contact-c1",
+   "dt6p-contact-c2",
+   "dt6p-contact-c3",
+   "dt6p-contact-c4",
+   "dt6p-plug-c5",
+   "dt6p-plug-c6",
+   "dt6p-wedge",
+   "dt6s",
+   "dt6s-contact-c1",
+   "dt6s-contact-c2",
+   "dt6s-contact-c3",
+   "dt6s-contact-c4",
+   "dt6s-plug-c5",
+   "dt6s-plug-c6",
+   "dt6s-wedge",
+   "dt8p",
+   "dt8p-contact-c1",
+   "dt8p-contact-c2",
+   "dt8p-contact-c3",
+   "dt8p-contact-c4",
+   "dt8p-contact-c5",
+   "dt8p-contact-c6",
+   "dt8p-contact-c7",
+   "dt8p-contact-c8",
+   "dt8p-wedge",
+   "dt8s",
+   "dt8s-contact-c1",
+   "dt8s-contact-c2",
+   "dt8s-contact-c3",
+   "dt8s-contact-c4",
+   "dt8s-contact-c5",
+   "dt8s-contact-c6",
+   "dt8s-contact-c7",
+   "dt8s-contact-c8",
+   "dt8s-wedge",
+   "fan",
+   "five",
+   "five-inline-fuse",
+   "gnd",
+   "hv",
+   "key",
+   "leg",
+   "lvd",
+   "main-fuse",
+   "main-holder",
+   "main-rail",
+   "mast",
+   "nano",
+   "nine",
+   "pcb",
+   "sense-resistor",
+   "shifter-1",
+   "shifter-2",
+   "splice:five-input-protected",
+   "splice:five-input-return",
+   "splice:five-logic",
+   "splice:five-output-return",
+   "splice:hv-five",
+   "splice:hv-nine",
+   "splice:hv-wg",
+   "splice:nine-input-return",
+   "splice:nine-output-return",
+   "splice:nine-vin",
+   "splice:wg-block",
+   "splice:wg-input-return",
+   "splice:wg-output-return",
+   "switch",
+   "usb",
+   "wg"
+  ],
+  "volumes": [
+   "audio:body",
+   "audio:card",
+   "audio:sd-reserve",
+   "bat:inner-relief-lane",
+   "bat:jacket-lane",
+   "bat:locknut-tool-zone",
+   "bat:nut-flank-1",
+   "bat:portal",
+   "box:X_POS-shell",
+   "box:Y_NEG-shell",
+   "box:Y_POS-shell",
+   "box:plate-hole-0-access-zone",
+   "box:plate-hole-1-access-zone",
+   "box:plate-hole-2-access-zone",
+   "box:plate-hole-3-access-zone",
+   "box:plate-seat",
+   "branch-block:blade-1",
+   "branch-block:blade-2",
+   "branch-block:blade-3",
+   "branch-block:blade-4",
+   "branch-block:cover",
+   "branch-block:feed-tool-zone",
+   "branch-block:hole-0-tool-zone",
+   "branch-block:hole-1-tool-zone",
+   "branch-block:out-1-tool-zone",
+   "branch-block:out-2-tool-zone",
+   "branch-block:out-3-tool-zone",
+   "branch-block:out-4-tool-zone",
+   "breather:breather-nut-tool-zone",
+   "dt6p-contact-c1:body",
+   "dt6p-contact-c2:body",
+   "dt6p-contact-c3:body",
+   "dt6p-contact-c4:body",
+   "dt6p-plug-c5:body",
+   "dt6p-plug-c6:body",
+   "dt6p-wedge:body",
+   "dt6p:body",
+   "dt6p:c1-seat",
+   "dt6p:c2-seat",
+   "dt6p:c3-seat",
+   "dt6p:c4-seat",
+   "dt6p:c5-seat",
+   "dt6p:c6-seat",
+   "dt6p:mate-seat",
+   "dt6p:wedge-seat",
+   "dt6s-contact-c1:body",
+   "dt6s-contact-c2:body",
+   "dt6s-contact-c3:body",
+   "dt6s-contact-c4:body",
+   "dt6s-plug-c5:body",
+   "dt6s-plug-c6:body",
+   "dt6s-wedge:body",
+   "dt6s:body",
+   "dt6s:c1-seat",
+   "dt6s:c2-seat",
+   "dt6s:c3-seat",
+   "dt6s:c4-seat",
+   "dt6s:c5-seat",
+   "dt6s:c6-seat",
+   "dt6s:mate-seat",
+   "dt6s:wedge-seat",
+   "dt8p-contact-c1:body",
+   "dt8p-contact-c2:body",
+   "dt8p-contact-c3:body",
+   "dt8p-contact-c4:body",
+   "dt8p-contact-c5:body",
+   "dt8p-contact-c6:body",
+   "dt8p-contact-c7:body",
+   "dt8p-contact-c8:body",
+   "dt8p-wedge:body",
+   "dt8p:body",
+   "dt8p:c1-seat",
+   "dt8p:c2-seat",
+   "dt8p:c3-seat",
+   "dt8p:c4-seat",
+   "dt8p:c5-seat",
+   "dt8p:c6-seat",
+   "dt8p:c7-seat",
+   "dt8p:c8-seat",
+   "dt8p:mate-seat",
+   "dt8p:wedge-seat",
+   "dt8s-contact-c1:body",
+   "dt8s-contact-c2:body",
+   "dt8s-contact-c3:body",
+   "dt8s-contact-c4:body",
+   "dt8s-contact-c5:body",
+   "dt8s-contact-c6:body",
+   "dt8s-contact-c7:body",
+   "dt8s-contact-c8:body",
+   "dt8s-wedge:body",
+   "dt8s:body",
+   "dt8s:c1-seat",
+   "dt8s:c2-seat",
+   "dt8s:c3-seat",
+   "dt8s:c4-seat",
+   "dt8s:c5-seat",
+   "dt8s:c6-seat",
+   "dt8s:c7-seat",
+   "dt8s:c8-seat",
+   "dt8s:mate-seat",
+   "dt8s:wedge-seat",
+   "fan:body",
+   "five-inline-fuse:blade",
+   "five-inline-fuse:cap",
+   "five-inline-fuse:cap-pull",
+   "five-inline-fuse:collar-a",
+   "five-inline-fuse:collar-b",
+   "five:ear-slot-0-tool-zone",
+   "five:ear-slot-1-tool-zone",
+   "gnd:body",
+   "gnd:hole-0-tool-zone",
+   "gnd:hole-1-tool-zone",
+   "gnd:screw-a1-tool-zone",
+   "gnd:screw-a10-out-y-ring-small",
+   "gnd:screw-a10-tool-zone",
+   "gnd:screw-a2-out-y-ring-small",
+   "gnd:screw-a2-tool-zone",
+   "gnd:screw-a3-out-y-ring-small-ring-mid",
+   "gnd:screw-a3-tool-zone",
+   "gnd:screw-a4-out-y-ring-small-ring-mid",
+   "gnd:screw-a4-tool-zone",
+   "gnd:screw-a5-out-y-ring-small",
+   "gnd:screw-a5-tool-zone",
+   "gnd:screw-a6-tool-zone",
+   "gnd:screw-a7-tool-zone",
+   "gnd:screw-a8-out-y-ring-small",
+   "gnd:screw-a8-tool-zone",
+   "gnd:screw-a9-tool-zone",
+   "gnd:screw-b1-tool-zone",
+   "gnd:screw-b10-tool-zone",
+   "gnd:screw-b2-tool-zone",
+   "gnd:screw-b3-tool-zone",
+   "gnd:screw-b4-tool-zone",
+   "gnd:screw-b5-tool-zone",
+   "gnd:screw-b6-tool-zone",
+   "gnd:screw-b7-tool-zone",
+   "gnd:screw-b8-tool-zone",
+   "gnd:screw-b9-tool-zone",
+   "gnd:stud-1-tool-zone",
+   "gnd:stud-2-tool-zone",
+   "hv:body",
+   "hv:cover-pull-zone",
+   "hv:cover-socket-0",
+   "hv:cover-socket-1",
+   "hv:hole-0-pan-head-proxy",
+   "hv:hole-0-tool-zone",
+   "hv:hole-1-pan-head-proxy",
+   "hv:hole-1-tool-zone",
+   "hv:included-cover",
+   "hv:sense-seat-4-out-y",
+   "hv:stud-1-in-y",
+   "hv:stud-1-tool-zone",
+   "hv:stud-2-out-y",
+   "hv:stud-2-tool-zone",
+   "hv:stud-3-tool-zone",
+   "hv:stud-4-in-y",
+   "hv:stud-4-sense-out-y",
+   "hv:stud-4-tool-zone",
+   "key:inner-relief-lane",
+   "key:jacket-lane",
+   "key:locknut-tool-zone",
+   "key:loop-reserve",
+   "key:nut-flank-1",
+   "key:portal",
+   "leg:harness-axis-seat",
+   "leg:inner-relief-lane",
+   "leg:jacket-lane",
+   "leg:locknut-tool-zone",
+   "leg:loop-reserve",
+   "leg:portal",
+   "lvd:b-minus-tool-zone",
+   "lvd:b-plus-tool-zone",
+   "lvd:body",
+   "lvd:dip-tool",
+   "lvd:hole-0-tool-zone",
+   "lvd:hole-1-tool-zone",
+   "lvd:hole-2-tool-zone",
+   "lvd:hole-3-tool-zone",
+   "lvd:l-minus-tool-zone",
+   "lvd:l-plus-tool-zone",
+   "main-fuse:body",
+   "main-holder:carrier",
+   "main-holder:carrier-clear",
+   "main-holder:carrier-seat",
+   "main-holder:line-axis",
+   "main-holder:line-driver-zone",
+   "main-holder:load-axis",
+   "main-holder:load-driver-zone",
+   "main-rail:body",
+   "main-rail:rail-hole-0-driver-zone",
+   "main-rail:rail-hole-1-driver-zone",
+   "mast:cap-flank-2",
+   "mast:harness-axis-seat",
+   "mast:inner-relief-lane",
+   "mast:jacket-clamp-zone",
+   "mast:jacket-lane",
+   "mast:locknut-tool-zone",
+   "mast:loop-reserve",
+   "mast:nut-flank-1",
+   "mast:nut-flank-2",
+   "mast:portal",
+   "nano:antenna-zone",
+   "nano:body",
+   "nano:lift-zone",
+   "nano:usb-axis",
+   "nano:usb-plug-zone",
+   "nine:body",
+   "nine:ear-slot-0-tool-zone",
+   "nine:ear-slot-1-tool-zone",
+   "pcb:board",
+   "pcb:fan-feed-axis",
+   "pcb:key5-axis",
+   "pcb:spk-plus-axis",
+   "pcb:standoff-0-tool-zone",
+   "pcb:standoff-1-tool-zone",
+   "pcb:standoff-2-tool-zone",
+   "splice:five-input-protected:body",
+   "splice:five-input-return:body",
+   "splice:five-logic:body",
+   "splice:five-output-return:body",
+   "splice:hv-five:body",
+   "splice:hv-nine:body",
+   "splice:hv-wg:body",
+   "splice:nine-input-return:body",
+   "splice:nine-output-return:body",
+   "splice:nine-vin:body",
+   "splice:wg-block:body",
+   "splice:wg-input-return:body",
+   "splice:wg-output-return:body",
+   "switch:line-axis",
+   "switch:line-side-tool-zone",
+   "switch:load-side-tool-zone",
+   "switch:nut-access-zone",
+   "usb:body",
+   "usb:cap",
+   "usb:outer-flange",
+   "usb:panel-nut-tool-zone",
+   "usb:rear-barrel",
+   "usb:tail-axis",
+   "wg:base-spreader",
+   "wg:base-spreader-leads",
+   "wg:ear-0-tool-zone",
+   "wg:ear-1-tool-zone",
+   "wg:fan-inlet",
+   "wg:fan-outlet",
+   "wg:fin-top",
+   "wg:raised-body-fallback"
+  ],
+  "rules": [
+   "K16 unfused length to main holder",
+   "K17/K29/K33 translation strokes; K18(e) departure from declared seat",
+   "K18(d)/K20 gland nut and relief lanes",
+   "K20 modeled tool approach and rim reach, terminal and hole axis; rail wire permission",
+   "K29(d) mounted seat present",
+   "K29(h-i) exact terminal and own lane passage",
+   "K30/K34 factory span profile, endpoint admission and length plus stock",
+   "R27/K31 nominal thermal reserve occupancy, fan inlet containment and flow axis",
+   "R33 splice barrel against other bodies and seats",
+   "bend and terminal straight",
+   "joints",
+   "landings",
+   "payout gaps: one straight versus one rigid piece, same stroke station",
+   "span ends and tangents",
+   "splice barrel ends",
+   "wire against installed bodies, splices, seats and scheduled zones",
+   "wire gap, including folded portions and common lane exception"
+  ],
+  "coarse_mm": 0.5,
+  "fine_mm": 0.05,
+  "skipped": [
+   [
+    "end",
+    "bat-fuse/0:battery-receiver",
+    "terminal geometry or pose unknown"
+   ],
+   [
+    "end",
+    "bat-lvd/0:battery-receiver",
+    "terminal geometry or pose unknown"
+   ],
+   [
+    "end",
+    "strap-common/0:strap-buttons",
+    "terminal geometry or pose unknown"
+   ],
+   [
+    "end",
+    "strap-d10/0:strap-buttons",
+    "terminal geometry or pose unknown"
+   ],
+   [
+    "end",
+    "strap-d11/0:strap-buttons",
+    "terminal geometry or pose unknown"
+   ],
+   [
+    "end",
+    "strap-d6/0:strap-buttons",
+    "terminal geometry or pose unknown"
+   ],
+   [
+    "end",
+    "strap-d7/0:strap-buttons",
+    "terminal geometry or pose unknown"
+   ],
+   [
+    "motion",
+    "box:lid-open",
+    "hinge or unclipped withdrawal not sampled by straight service-stroke check"
+   ],
+   [
+    "motion",
+    "dt6p:unmate",
+    "hinge or unclipped withdrawal not sampled by straight service-stroke check"
+   ],
+   [
+    "motion",
+    "dt6s:unmate",
+    "hinge or unclipped withdrawal not sampled by straight service-stroke check"
+   ],
+   [
+    "motion",
+    "dt8p:unmate",
+    "hinge or unclipped withdrawal not sampled by straight service-stroke check"
+   ],
+   [
+    "motion",
+    "dt8s:unmate",
+    "hinge or unclipped withdrawal not sampled by straight service-stroke check"
+   ],
+   [
+    "motion",
+    "key-loop:strap-buttons",
+    "moving hand-off or connector position unknown"
+   ],
+   [
+    "motion",
+    "leg-loop:dt6p",
+    "payout hardware versus moving wires not sampled; wire pairs sampled separately"
+   ],
+   [
+    "motion",
+    "mast-loop:dt8p",
+    "payout hardware versus moving wires not sampled; wire pairs sampled separately"
+   ],
+   [
+    "motion",
+    "nano:nano-unplug",
+    "own cable must follow 25 mm; slack not checked"
+   ],
+   [
+    "motion",
+    "switch:reach-toggle",
+    "hinge or unclipped withdrawal not sampled by straight service-stroke check"
+   ],
+   [
+    "part",
+    "battery",
+    "pose unknown"
+   ],
+   [
+    "part",
+    "battery-receiver",
+    "hand-off position unknown"
+   ],
+   [
+    "part",
+    "strap-buttons",
+    "hand-off position unknown"
+   ],
+   [
+    "rule",
+    "K20 tool start touch",
+    "recess and exact screw-head seating not sampled"
+   ],
+   [
+    "rule",
+    "K29(a,e,f)",
+    "general fastener/own-seat contacts, reserve-versus-support and lid hinge not sampled"
+   ],
+   [
+    "rule",
+    "K34 fuse/ampacity",
+    "electrical protection of direct factory leads not sampled"
+   ],
+   [
+    "rule",
+    "cylinder tolerances",
+    "axis-aligned cylinders use an inscribed tolerance expansion; corner lobes and non-axial expansion not sampled"
+   ],
+   [
+    "rule",
+    "wall fit/USB flat",
+    "wire passage sampled only at scheduled cylindrical portals; rim and cutout hardware fit not sampled"
+   ],
+   [
+    "span",
+    "five-input-protected/1",
+    "surplus of 1e-05 mm to fold; stowage not checked"
+   ],
+   [
+    "span",
+    "usb-data/0",
+    "factory lead length, termination stock or wall allowance unknown"
+   ],
+   [
+    "tool",
+    "nine:ear-slot-0-tool",
+    "terminal or hole position unknown"
+   ],
+   [
+    "tool",
+    "nine:ear-slot-1-tool",
+    "terminal or hole position unknown"
+   ],
+   [
+    "volume",
+    "bat:cap-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:cap-flank-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:cap-flank-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:cap-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:cutout",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:handoff-reserve",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:nut-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:nut-flank-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "bat:nut-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:X_NEG-shell",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:base-rim-x-n",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:base-rim-x-p",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:base-rim-y-n",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:base-rim-y-p",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:floor-shell",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:frame",
+    "worn reserve or obstacle not modelled"
+   ],
+   [
+    "volume",
+    "box:hinge-left-base",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:hinge-left-leaf",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:hinge-right-base",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:hinge-right-leaf",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:latch-left-base",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:latch-left-leaf",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:latch-right-base",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:latch-right-leaf",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:lid-edge-0",
+    "unknown or unsupported solid (only boxes and cylinders sampled)"
+   ],
+   [
+    "volume",
+    "box:lid-edge-1",
+    "unknown or unsupported solid (only boxes and cylinders sampled)"
+   ],
+   [
+    "volume",
+    "box:lid-edge-2",
+    "unknown or unsupported solid (only boxes and cylinders sampled)"
+   ],
+   [
+    "volume",
+    "box:lid-edge-3",
+    "unknown or unsupported solid (only boxes and cylinders sampled)"
+   ],
+   [
+    "volume",
+    "box:lid-rim-x-n",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:lid-rim-x-p",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:lid-rim-y-n",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:lid-rim-y-p",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:lid-shell",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:plate-boss-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:plate-boss-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:plate-boss-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:plate-boss-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:plate-wing-n",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:plate-wing-p",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "box:saddle",
+    "worn reserve or obstacle not modelled"
+   ],
+   [
+    "volume",
+    "box:strap",
+    "worn reserve or obstacle not modelled"
+   ],
+   [
+    "volume",
+    "branch-block:blade-1-pull",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:blade-2-pull",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:blade-3-pull",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:blade-4-pull",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:cover-pull",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:feed-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:hole-0-pan-head-proxy",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:hole-1-pan-head-proxy",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:out-1-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:out-2-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:out-3-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "branch-block:out-4-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "breather:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "breather:cutout",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "breather:exposure",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "breather:membrane-face",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "data-r2:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "data-r3:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "data-r4:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "data-r5:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "divider-r10k:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "divider-r22k:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt6p:hand-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt6p:withdraw-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt6s:hand-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt6s:withdraw-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt8p:hand-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt8p:withdraw-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt8s:hand-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "dt8s:withdraw-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "fan:minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "fan:plus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five-inline-fuse:blade-pull",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five-inline-fuse:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five-inline-fuse:clip",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five:ear-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five:ear-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five:in-minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five:in-plus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five:out-minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "five:out-plus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:hole-0-pan-head-proxy",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:hole-1-pan-head-proxy",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a1-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a1-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a1-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a1-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a1-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a10-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a10-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a10-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a10-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a2-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a2-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a2-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a2-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a3-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a3-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a3-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a3-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a4-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a4-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a4-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a4-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a5-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a5-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a5-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a5-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a6-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a6-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a6-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a6-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a6-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a7-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a7-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a7-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a7-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a7-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a8-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a8-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a8-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a8-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a9-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-a9-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a9-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a9-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-a9-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b1-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b1-in-y-ring-small",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b1-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b1-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b1-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b10-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b10-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b10-in-y-ring-small-ring-mid",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b10-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b10-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b2-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b2-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b2-in-y-ring-small-ring-mid",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b2-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b2-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b3-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b3-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b3-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b3-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b3-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b4-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b4-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b4-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b4-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b4-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b5-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b5-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b5-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b5-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b5-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b6-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b6-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b6-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b6-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b6-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b7-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b7-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b7-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b7-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b7-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b8-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b8-in-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b8-in-y-ring-small-ring-mid",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b8-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b8-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b9-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b9-in-y-ring-small",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:screw-b9-in-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b9-out-y-ring-small",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:screw-b9-out-y-ring-small-ring-mid",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:stud-1-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:stud-1-in-y",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:stud-1-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:stud-1-upper-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:stud-1-upper-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:stud-2-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:stud-2-in-y",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "gnd:stud-2-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:stud-2-upper-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "gnd:stud-2-upper-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:sense-seat-1-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:sense-seat-1-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:sense-seat-2-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:sense-seat-2-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:sense-seat-3-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:sense-seat-3-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:sense-seat-4-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-1-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "hv:stud-1-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-1-sense-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-1-sense-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-2-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "hv:stud-2-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-2-sense-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-2-sense-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-3-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "hv:stud-3-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-3-out-y",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "hv:stud-3-sense-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-3-sense-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-4-hardware",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "hv:stud-4-out-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "hv:stud-4-sense-in-y",
+    "exit option not selected"
+   ],
+   [
+    "volume",
+    "key:cap-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:cap-flank-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:cap-flank-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:cap-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:cutout",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:handoff-reserve",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:nut-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:nut-flank-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "key:nut-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:cap-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:cap-flank-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:cap-flank-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:cap-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:cutout",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:exit-access-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:jacket-clamp-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:nut-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:nut-flank-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:nut-flank-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:nut-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "leg:outboard-restraint-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:b-minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:b-plus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:hole-0-fastener-envelope",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:hole-1-fastener-envelope",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:hole-2-fastener-envelope",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:hole-3-fastener-envelope",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:l-minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "lvd:l-plus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "main-holder:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:cap-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:cap-flank-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:cap-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:cutout",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:exit-access-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:nut-flank-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:nut-flank-3",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "mast:outboard-restraint-zone",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:audio-return-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:body-data-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:five-rail-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:head-data-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:key1-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:key2-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:key3-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:key4-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:leg-data-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:logic-return-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:nano-return-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:neck-data-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:sense-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:spk-minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:standoff-0",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:standoff-1",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:standoff-2",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "pcb:vin-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "sense-resistor:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "shifter-1:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "shifter-2:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "switch:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "switch:bushing",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "switch:cutout",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "switch:load-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "switch:off-label",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "switch:toggle",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "switch:toggle-reach",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "usb:cap-access",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "usb:cutout",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:body",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:ear-0-fastener-envelope",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:ear-1-fastener-envelope",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:fins-hot",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:grommet",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:in-minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:in-plus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:out-minus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:out-plus-axis",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:outlet-hot",
+    "no applicable sample or beyond coarse bounds"
+   ],
+   [
+    "volume",
+    "wg:wg-raised-body",
+    "inactive in installed assembly"
+   ],
+   [
+    "wall",
+    "X_NEG",
+    "thickness unknown; zero_wall_reach inside, exterior_scenario=6.0 mm outside"
+   ],
+   [
+    "wall",
+    "X_POS",
+    "thickness unknown; zero_wall_reach inside, exterior_scenario=6.0 mm outside"
+   ],
+   [
+    "wall",
+    "Y_NEG",
+    "thickness unknown; zero_wall_reach inside, exterior_scenario=6.0 mm outside"
+   ],
+   [
+    "wall",
+    "Y_POS",
+    "thickness unknown; zero_wall_reach inside, exterior_scenario=6.0 mm outside"
+   ]
+  ]
+ },
+ "findings": []
+}

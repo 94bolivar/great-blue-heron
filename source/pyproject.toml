@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heron-layout"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.6; python_version < '3.11'",
+    "numpy>=2.3.4; python_version >= '3.11'",
+    "scipy>=1.15.3; python_version < '3.11'",
+    "scipy>=1.16.2; python_version >= '3.11'",
+]
+
+[project.optional-dependencies]
+draw = [
+    "pymupdf>=1.26.7; python_version < '3.11'",
+    "pymupdf>=1.28.2; python_version >= '3.11'",
+]
+
+[tool.setuptools.packages.find]
+include = ["heron_layout"]
+
+[tool.setuptools.package-data]
+heron_layout = ["engine/*.mjs"]

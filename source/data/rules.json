@@ -1,0 +1,4351 @@
+{
+  "assembly_states": {
+    "inputs": [],
+    "source_id": "schema",
+    "status": "inferred",
+    "value": [
+      "installed",
+      "lid_open",
+      "service",
+      "fallback"
+    ]
+  },
+  "bundles": {
+    "bat-jacket": {
+      "clamp_distance_mm": null,
+      "id": "bat-jacket",
+      "local_lane_volume_ids": [
+        "jacket-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "bat-fuse",
+          "bat-lvd"
+        ]
+      },
+      "mount_instance_id": "bat",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 12
+      },
+      "sleeve_od_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 12.0
+      }
+    },
+    "bat-relief": {
+      "clamp_distance_mm": null,
+      "id": "bat-relief",
+      "local_lane_volume_ids": [
+        "inner-relief-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "bat-fuse",
+          "bat-lvd"
+        ]
+      },
+      "mount_instance_id": "bat",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 12
+      },
+      "sleeve_od_mm": null
+    },
+    "key-jacket": {
+      "clamp_distance_mm": null,
+      "id": "key-jacket",
+      "local_lane_volume_ids": [
+        "jacket-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "strap-common",
+          "strap-d10",
+          "strap-d11",
+          "strap-d6",
+          "strap-d7"
+        ]
+      },
+      "mount_instance_id": "key",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 9
+      },
+      "sleeve_od_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 9.0
+      }
+    },
+    "key-relief": {
+      "clamp_distance_mm": null,
+      "id": "key-relief",
+      "local_lane_volume_ids": [
+        "inner-relief-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "strap-common",
+          "strap-d10",
+          "strap-d11",
+          "strap-d6",
+          "strap-d7"
+        ]
+      },
+      "mount_instance_id": "key",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 9
+      },
+      "sleeve_od_mm": null
+    },
+    "leg-jacket": {
+      "clamp_distance_mm": {
+        "inputs": [],
+        "source_id": "service-model",
+        "status": "unverified",
+        "value": 25
+      },
+      "id": "leg-jacket",
+      "local_lane_volume_ids": [
+        "jacket-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "branch-leg-l",
+          "branch-leg-r",
+          "leg-return",
+          "leg-data"
+        ]
+      },
+      "mount_instance_id": "leg",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 11
+      },
+      "sleeve_od_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 11
+      }
+    },
+    "leg-relief": {
+      "clamp_distance_mm": null,
+      "id": "leg-relief",
+      "local_lane_volume_ids": [
+        "inner-relief-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "branch-leg-l",
+          "branch-leg-r",
+          "leg-return",
+          "leg-data"
+        ]
+      },
+      "mount_instance_id": "leg",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 11
+      },
+      "sleeve_od_mm": null
+    },
+    "mast-jacket": {
+      "clamp_distance_mm": {
+        "inputs": [],
+        "source_id": "service-model",
+        "status": "unverified",
+        "value": 25
+      },
+      "id": "mast-jacket",
+      "local_lane_volume_ids": [
+        "jacket-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "branch-body",
+          "branch-neck-head",
+          "mast-return",
+          "mast-body-data",
+          "mast-head-data",
+          "mast-neck-data",
+          "mast-spk-minus",
+          "mast-spk-plus"
+        ]
+      },
+      "mount_instance_id": "mast",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 12
+      },
+      "sleeve_od_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 12
+      }
+    },
+    "mast-relief": {
+      "clamp_distance_mm": null,
+      "id": "mast-relief",
+      "local_lane_volume_ids": [
+        "inner-relief-lane"
+      ],
+      "member_ids": {
+        "inputs": [],
+        "source_id": "logical-build",
+        "status": "inferred",
+        "value": [
+          "branch-body",
+          "branch-neck-head",
+          "mast-return",
+          "mast-body-data",
+          "mast-head-data",
+          "mast-neck-data",
+          "mast-spk-minus",
+          "mast-spk-plus"
+        ]
+      },
+      "mount_instance_id": "mast",
+      "pack_limit_mm": {
+        "inputs": [],
+        "source_id": "A-19",
+        "status": "unverified",
+        "value": 12
+      },
+      "sleeve_od_mm": null
+    }
+  },
+  "current_cases": {
+    "battery-current": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "protection-study",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "battery-current",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "battery"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "No enforced battery limit documented. D-9 is a 7 A design ceiling, not a limiter."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    },
+    "battery-fault": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "protection-study",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": {
+        "inputs": [],
+        "source_id": "protection-study",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "battery-fault",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "battery",
+          "main-fuse",
+          "switch"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Prospective current of actual battery, receiver and leads is not measured."
+      },
+      "question": "fault_duty",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    },
+    "battery-inrush": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "protection-study",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": {
+        "inputs": [],
+        "source_id": "protection-study",
+        "status": "unverified",
+        "value": null
+      },
+      "fault_estimate_a": null,
+      "id": "battery-inrush",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "battery",
+          "main-fuse",
+          "switch",
+          "lvd"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "No measured waveform, loop resistance, capacitance or pulse response."
+      },
+      "question": "closing_inrush",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    },
+    "body-case": {
+      "bound_a": {
+        "inputs": [
+          "schedule.json#/branches/body/fuse_rating_a"
+        ],
+        "source_id": "H-32",
+        "status": "requirement",
+        "value": 4.0
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "body-case",
+      "kind": "independent_branches",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "fuse-sizing comparison; the fuse is not a cutoff at its rating; one independently fused 5045 circuit only."
+      },
+      "question": "fuse_sizing",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "body-fault": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {
+        "branch_id": {
+          "inputs": [],
+          "source_id": "H-32",
+          "status": "requirement",
+          "value": "body"
+        }
+      },
+      "duration_s": null,
+      "fault_estimate_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "body-fault",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Prospective fault bound and exact installed ATO interruption documentation not established for this circuit."
+      },
+      "question": "fault_duty",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "branch-sum": {
+      "bound_a": {
+        "inputs": [
+          "schedule.json#/branches/body/fuse_rating_a",
+          "schedule.json#/branches/leg-l/fuse_rating_a",
+          "schedule.json#/branches/leg-r/fuse_rating_a",
+          "schedule.json#/branches/neck-head/fuse_rating_a"
+        ],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": 9.0
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "branch-sum",
+      "kind": "independent_branches",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "fuse-sizing comparison; the fuse is not a cutoff at its rating; sum of four downstream nominal branch fuse ratings, not a bound on WG output fault duty."
+      },
+      "question": "fuse_sizing",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "five-output": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "five-v",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "five-output",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "five"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "5 A nameplate/listing does not prove an enforced limit or exact-unit identity."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    },
+    "leg-l-case": {
+      "bound_a": {
+        "inputs": [
+          "schedule.json#/branches/leg-l/fuse_rating_a"
+        ],
+        "source_id": "H-32",
+        "status": "requirement",
+        "value": 1.0
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "leg-l-case",
+      "kind": "independent_branches",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "fuse-sizing comparison; the fuse is not a cutoff at its rating; one independently fused 5045 circuit only."
+      },
+      "question": "fuse_sizing",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "leg-l-fault": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {
+        "branch_id": {
+          "inputs": [],
+          "source_id": "H-32",
+          "status": "requirement",
+          "value": "leg-l"
+        }
+      },
+      "duration_s": null,
+      "fault_estimate_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "leg-l-fault",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Prospective fault bound and exact installed ATO interruption documentation not established for this circuit."
+      },
+      "question": "fault_duty",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "leg-r-case": {
+      "bound_a": {
+        "inputs": [
+          "schedule.json#/branches/leg-r/fuse_rating_a"
+        ],
+        "source_id": "H-32",
+        "status": "requirement",
+        "value": 1.0
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "leg-r-case",
+      "kind": "independent_branches",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "fuse-sizing comparison; the fuse is not a cutoff at its rating; one independently fused 5045 circuit only."
+      },
+      "question": "fuse_sizing",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "leg-r-fault": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {
+        "branch_id": {
+          "inputs": [],
+          "source_id": "H-32",
+          "status": "requirement",
+          "value": "leg-r"
+        }
+      },
+      "duration_s": null,
+      "fault_estimate_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "leg-r-fault",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Prospective fault bound and exact installed ATO interruption documentation not established for this circuit."
+      },
+      "question": "fault_duty",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "main-fuse-sizing": {
+      "bound_a": {
+        "inputs": [
+          "parts.json#/parts/klkd010/ratings/current_a/max"
+        ],
+        "source_id": "klkd",
+        "status": "datasheet",
+        "value": 10.0
+      },
+      "conditions": {
+        "time_current_135_pct_s": {
+          "inputs": [],
+          "source_id": "klkd",
+          "status": "datasheet",
+          "value": 3600.0
+        },
+        "time_current_200_pct_s": {
+          "inputs": [],
+          "source_id": "klkd",
+          "status": "datasheet",
+          "value": 120.0
+        }
+      },
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "main-fuse-sizing",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "main-fuse"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "fuse-sizing comparison; the fuse is not a cutoff at its rating"
+      },
+      "question": "fuse_sizing",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    },
+    "neck-head-case": {
+      "bound_a": {
+        "inputs": [
+          "schedule.json#/branches/neck-head/fuse_rating_a"
+        ],
+        "source_id": "H-32",
+        "status": "requirement",
+        "value": 3.0
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "neck-head-case",
+      "kind": "independent_branches",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "fuse-sizing comparison; the fuse is not a cutoff at its rating; one independently fused 5045 circuit only."
+      },
+      "question": "fuse_sizing",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "neck-head-fault": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {
+        "branch_id": {
+          "inputs": [],
+          "source_id": "H-32",
+          "status": "requirement",
+          "value": "neck-head"
+        }
+      },
+      "duration_s": null,
+      "fault_estimate_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "neck-head-fault",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "branch-block"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Prospective fault bound and exact installed ATO interruption documentation not established for this circuit."
+      },
+      "question": "fault_duty",
+      "voltage_range_vdc": {
+        "inputs": [
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/min",
+          "parts.json#/parts/wg18-40s2420/ratings/output_vdc/max"
+        ],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": [
+          23.7,
+          24.4
+        ]
+      }
+    },
+    "nine-output": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "nine-record",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "nine-output",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "nine"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "1 A nominal option name only; received unit, applicable voltage range and enforced limit are unknown."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    },
+    "sense-current": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "sense-current",
+      "kind": "resistive_limit",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "sense-resistor"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Sense resistor is on fused HV+; actual verified minimum resistance required before evaluating sense current."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    },
+    "shifter-1-signal": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "shifter-1-signal",
+      "kind": "signal",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "shifter-1"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Exact shifter output current unknown."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "shifter-2-signal": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "shifter-2-signal",
+      "kind": "signal",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "shifter-2"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Exact shifter output current unknown."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "speaker-current": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "speaker-current",
+      "kind": "signal",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "audio"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Differential audio output; no grounded conductor or verified limiting condition."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "strap-current": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "strap-current",
+      "kind": "signal",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "nano"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "Pull-up signal only; unknown exact condition and current."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "wg-battery-current": {
+      "bound_a": {
+        "inputs": [],
+        "source_id": "wg-manual",
+        "status": "unverified",
+        "value": null
+      },
+      "conditions": {},
+      "duration_s": null,
+      "fault_estimate_a": null,
+      "id": "wg-battery-current",
+      "kind": "upstream_source",
+      "limiter_ids": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": [
+          "wg"
+        ]
+      },
+      "method": {
+        "inputs": [],
+        "source_id": "K6-data",
+        "status": "inferred",
+        "value": "No bound over battery input. Documented 21–24 A hiccup is at Vin=24 V only; diagnostic comparison is 22.4 A from 14 AWG ×0.7 versus 24 A (1.6 A deficit)."
+      },
+      "question": "continuous_enforced",
+      "voltage_range_vdc": {
+        "inputs": [],
+        "source_id": "H-38",
+        "status": "requirement",
+        "value": [
+          27.0,
+          42.0
+        ]
+      }
+    }
+  },
+  "derates": {},
+  "id": "strict-wall",
+  "connector_pins": {
+    "dt6:c1": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "br_leg_l"
+    },
+    "dt6:c2": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "br_leg_r"
+    },
+    "dt6:c3": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "gnd_star"
+    },
+    "dt6:c4": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "leg-data"
+    },
+    "dt8:c1": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "br_body"
+    },
+    "dt8:c2": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "gnd_star"
+    },
+    "dt8:c3": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "body-data"
+    },
+    "dt8:c4": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "neck-data"
+    },
+    "dt8:c5": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "head-data"
+    },
+    "dt8:c6": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "spk-plus"
+    },
+    "dt8:c7": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "spk-minus"
+    },
+    "dt8:c8": {
+      "inputs": [
+        "sources.json#/sources/H-34",
+        "sources.json#/sources/D-1"
+      ],
+      "source_id": "H-35",
+      "status": "requirement",
+      "value": "br_neck_head"
+    }
+  },
+  "layout_tally": {
+    "inputs": [],
+    "source_id": "D-17",
+    "status": "approved_decision",
+    "value": "include_layout_only"
+  },
+  "limits": {
+    "battery_continuous_max_a": {
+      "inputs": [],
+      "source_id": "D-9",
+      "status": "approved_decision",
+      "value": 7
+    },
+    "bend_od_multiple": {
+      "inputs": [],
+      "source_id": "D-4",
+      "status": "approved_decision",
+      "value": 6
+    },
+    "board_gap_mm": {
+      "inputs": [],
+      "source_id": "A-7",
+      "status": "unverified",
+      "value": 1.27
+    },
+    "body_inflated_gap_mm": {
+      "inputs": [],
+      "source_id": "D-6a",
+      "status": "approved_decision",
+      "value": 2
+    },
+    "body_nominal_gap_mm": {
+      "inputs": [],
+      "source_id": "D-6a",
+      "status": "approved_decision",
+      "value": 3
+    },
+    "dt_power_max_od_mm": {
+      "inputs": [],
+      "source_id": "D-11",
+      "status": "approved_decision",
+      "value": 3.05
+    },
+    "floor_wall_margin_mm": {
+      "inputs": [],
+      "source_id": "A-6",
+      "status": "unverified",
+      "value": 5
+    },
+    "inner_wall_datum_allowance_mm": {
+      "inputs": [
+        "parts.json#/enclosure/base_free_cells/0/solid/hi_mm"
+      ],
+      "source_id": "inner-datum-allowance",
+      "status": "inferred",
+      "value": 10.0
+    },
+    "loop_depth_mm": {
+      "inputs": [],
+      "source_id": "D-16",
+      "status": "unverified",
+      "value": 40
+    },
+    "loop_height_mm": {
+      "inputs": [],
+      "source_id": "D-16",
+      "status": "unverified",
+      "value": 34
+    },
+    "loop_width_mm": {
+      "inputs": [],
+      "source_id": "D-16",
+      "status": "unverified",
+      "value": 44
+    },
+    "main_fuse_a": {
+      "inputs": [],
+      "source_id": "D-9",
+      "status": "approved_decision",
+      "value": 10
+    },
+    "main_fuse_min_vdc": {
+      "inputs": [],
+      "source_id": "N1-answer",
+      "status": "approved_decision",
+      "value": 58
+    },
+    "mast_clamp_max_mm": {
+      "inputs": [],
+      "source_id": "H-53",
+      "status": "requirement",
+      "value": 100
+    },
+    "max_turn_rad": {
+      "inputs": [],
+      "source_id": "schema",
+      "status": "inferred",
+      "value": 1.5707963267948966
+    },
+    "operating_max_vdc": {
+      "inputs": [],
+      "source_id": "H-38",
+      "status": "requirement",
+      "value": 42
+    },
+    "operating_min_vdc": {
+      "inputs": [],
+      "source_id": "H-38",
+      "status": "requirement",
+      "value": 27
+    },
+    "pg16_gland_count": {
+      "inputs": [],
+      "source_id": "D-14",
+      "status": "approved_decision",
+      "value": 4
+    },
+    "straight_surplus_mm": {
+      "inputs": [],
+      "source_id": "D-6b",
+      "status": "approved_decision",
+      "value": 2
+    },
+    "switch_min_switching_a": {
+      "inputs": [],
+      "source_id": "N5-answer",
+      "status": "approved_decision",
+      "value": 25
+    },
+    "switch_min_switching_vdc": {
+      "inputs": [],
+      "source_id": "N5-answer",
+      "status": "approved_decision",
+      "value": 42
+    },
+    "unfused_battery_plus_mm": {
+      "inputs": [],
+      "source_id": "D-1",
+      "status": "approved_decision",
+      "value": 178
+    },
+    "wg_case_limit_c": {
+      "inputs": [],
+      "source_id": "H-21",
+      "status": "requirement",
+      "value": 60
+    },
+    "wg_test_s": {
+      "inputs": [],
+      "source_id": "H-21",
+      "status": "requirement",
+      "value": 600
+    },
+    "wing_reserve": {
+      "inputs": [],
+      "source_id": "D-18",
+      "status": "approved_decision",
+      "value": 0
+    },
+    "wire_gap_mm": {
+      "inputs": [],
+      "source_id": "D-6c",
+      "status": "approved_decision",
+      "value": 0.25
+    }
+  },
+  "loops": {
+    "key-loop": {
+      "gland_id": "key",
+      "id": "key-loop",
+      "members": {
+        "inputs": [],
+        "source_id": "D-16",
+        "status": "approved_decision",
+        "value": [
+          "strap-common",
+          "strap-d10",
+          "strap-d11",
+          "strap-d6",
+          "strap-d7"
+        ]
+      },
+      "min_extra_mm": {
+        "inputs": [],
+        "source_id": "A-12",
+        "status": "unverified",
+        "value": 60.0
+      },
+      "min_recoverable_mm": {
+        "inputs": [],
+        "source_id": "data-r22",
+        "status": "unverified",
+        "value": 30.0
+      },
+      "reserve_id": "loop-reserve"
+    },
+    "leg-loop": {
+      "gland_id": "leg",
+      "id": "leg-loop",
+      "members": {
+        "inputs": [],
+        "source_id": "D-16",
+        "status": "approved_decision",
+        "value": [
+          "branch-leg-l",
+          "branch-leg-r",
+          "leg-return",
+          "leg-data"
+        ]
+      },
+      "min_extra_mm": {
+        "inputs": [],
+        "source_id": "A-12",
+        "status": "unverified",
+        "value": 60.0
+      },
+      "min_recoverable_mm": {
+        "inputs": [],
+        "source_id": "data-r22",
+        "status": "unverified",
+        "value": 30.0
+      },
+      "reserve_id": "loop-reserve"
+    },
+    "mast-loop": {
+      "clamp_max_mm": {
+        "inputs": [],
+        "source_id": "H-53",
+        "status": "requirement",
+        "value": 100
+      },
+      "gland_id": "mast",
+      "id": "mast-loop",
+      "members": {
+        "inputs": [],
+        "source_id": "D-16",
+        "status": "approved_decision",
+        "value": [
+          "branch-body",
+          "branch-neck-head",
+          "mast-return",
+          "mast-body-data",
+          "mast-head-data",
+          "mast-neck-data",
+          "mast-spk-minus",
+          "mast-spk-plus"
+        ]
+      },
+      "min_extra_mm": {
+        "inputs": [],
+        "source_id": "A-12",
+        "status": "unverified",
+        "value": 60.0
+      },
+      "min_recoverable_mm": {
+        "inputs": [],
+        "source_id": "data-r22",
+        "status": "unverified",
+        "value": 30.0
+      },
+      "reserve_id": "loop-reserve"
+    }
+  },
+  "penetrations": {
+    "bat": {
+      "bearing_face": {
+        "inputs": [],
+        "source_id": "data-r5",
+        "status": "inferred",
+        "value": "outer"
+      },
+      "cutout_flat_u_mm": null,
+      "cutout_id": "cutout",
+      "installed_interior_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      },
+      "instance_id": "bat",
+      "interface": {
+        "inputs": [],
+        "source_id": "D-14",
+        "status": "approved_decision",
+        "value": "pg16"
+      },
+      "permitted_worn_faces": {
+        "inputs": [],
+        "source_id": "D-13",
+        "status": "approved_decision",
+        "value": [
+          "down"
+        ]
+      },
+      "portal_id": "portal",
+      "role": "gland_bat",
+      "service_ids": [
+        "locknut-tool"
+      ],
+      "wall_thickness_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "breather": {
+      "bearing_face": {
+        "inputs": [],
+        "source_id": "data-r5",
+        "status": "inferred",
+        "value": "outer"
+      },
+      "cutout_flat_u_mm": null,
+      "cutout_id": "cutout",
+      "installed_interior_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      },
+      "instance_id": "breather",
+      "interface": {
+        "inputs": [],
+        "source_id": "H-11",
+        "status": "requirement",
+        "value": "breather"
+      },
+      "permitted_worn_faces": {
+        "inputs": [],
+        "source_id": "A-20",
+        "status": "unverified",
+        "value": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      },
+      "portal_id": null,
+      "role": "breather",
+      "service_ids": [
+        "check-exposed",
+        "breather-nut-tool"
+      ],
+      "wall_thickness_mm": {
+        "inputs": [],
+        "source_id": "needs-measurement",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "key": {
+      "bearing_face": {
+        "inputs": [],
+        "source_id": "data-r5",
+        "status": "inferred",
+        "value": "outer"
+      },
+      "cutout_flat_u_mm": null,
+      "cutout_id": "cutout",
+      "installed_interior_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      },
+      "instance_id": "key",
+      "interface": {
+        "inputs": [],
+        "source_id": "D-14",
+        "status": "approved_decision",
+        "value": "pg16"
+      },
+      "permitted_worn_faces": {
+        "inputs": [],
+        "source_id": "D-13",
+        "status": "approved_decision",
+        "value": [
+          "up"
+        ]
+      },
+      "portal_id": "portal",
+      "role": "gland_key",
+      "service_ids": [
+        "locknut-tool",
+        "payout"
+      ],
+      "wall_thickness_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "leg": {
+      "bearing_face": {
+        "inputs": [],
+        "source_id": "data-r5",
+        "status": "inferred",
+        "value": "outer"
+      },
+      "cutout_flat_u_mm": null,
+      "cutout_id": "cutout",
+      "installed_interior_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      },
+      "instance_id": "leg",
+      "interface": {
+        "inputs": [],
+        "source_id": "D-14",
+        "status": "approved_decision",
+        "value": "pg16"
+      },
+      "permitted_worn_faces": {
+        "inputs": [],
+        "source_id": "D-13",
+        "status": "approved_decision",
+        "value": [
+          "down"
+        ]
+      },
+      "portal_id": "portal",
+      "role": "gland_leg",
+      "service_ids": [
+        "exit-access",
+        "locknut-tool",
+        "payout",
+        "jacket-restraint",
+        "jacket-clamp"
+      ],
+      "wall_thickness_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "mast": {
+      "bearing_face": {
+        "inputs": [],
+        "source_id": "data-r5",
+        "status": "inferred",
+        "value": "outer"
+      },
+      "cutout_flat_u_mm": null,
+      "cutout_id": "cutout",
+      "installed_interior_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      },
+      "instance_id": "mast",
+      "interface": {
+        "inputs": [],
+        "source_id": "D-14",
+        "status": "approved_decision",
+        "value": "pg16"
+      },
+      "permitted_worn_faces": {
+        "inputs": [],
+        "source_id": "D-13",
+        "status": "approved_decision",
+        "value": [
+          "up"
+        ]
+      },
+      "portal_id": "portal",
+      "role": "gland_mast",
+      "service_ids": [
+        "exit-access",
+        "locknut-tool",
+        "payout",
+        "jacket-restraint",
+        "jacket-clamp"
+      ],
+      "wall_thickness_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "switch": {
+      "bearing_face": {
+        "inputs": [],
+        "source_id": "am1-draw",
+        "status": "datasheet",
+        "value": "inner"
+      },
+      "cutout_flat_u_mm": null,
+      "cutout_id": "cutout",
+      "installed_interior_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      },
+      "instance_id": "switch",
+      "interface": {
+        "inputs": [],
+        "source_id": "D-7",
+        "status": "approved_decision",
+        "value": "switch"
+      },
+      "permitted_worn_faces": {
+        "inputs": [],
+        "source_id": "D-13",
+        "status": "approved_decision",
+        "value": [
+          "down"
+        ]
+      },
+      "portal_id": null,
+      "role": "master_switch",
+      "service_ids": [
+        "reach-toggle",
+        "nut-access"
+      ],
+      "wall_thickness_mm": {
+        "inputs": [],
+        "source_id": "D-7",
+        "status": "unverified",
+        "value": null
+      }
+    },
+    "usb": {
+      "bearing_face": {
+        "inputs": [],
+        "source_id": "data-r5",
+        "status": "inferred",
+        "value": "outer"
+      },
+      "cutout_flat_u_mm": {
+        "inputs": [],
+        "source_id": "usb-panel-drawing",
+        "status": "listed",
+        "value": 10.65
+      },
+      "cutout_id": "cutout",
+      "installed_interior_mm": {
+        "inputs": [],
+        "source_id": "K8-data",
+        "status": "unverified",
+        "value": null
+      },
+      "instance_id": "usb",
+      "interface": {
+        "inputs": [],
+        "source_id": "D-14",
+        "status": "approved_decision",
+        "value": "usb_cap"
+      },
+      "permitted_worn_faces": {
+        "inputs": [],
+        "source_id": "D-13",
+        "status": "approved_decision",
+        "value": [
+          "up"
+        ]
+      },
+      "portal_id": null,
+      "role": "usb_passthrough",
+      "service_ids": [
+        "external-usb",
+        "panel-nut-tool"
+      ],
+      "wall_thickness_mm": {
+        "inputs": [
+          "parts.json#/parts/usb-panel/ratings/usb_spec_table_range/min",
+          "parts.json#/parts/usb-panel/ratings/usb_spec_table_range/max",
+          "parts.json#/parts/usb-panel/ratings/usb_through_hole_description/min",
+          "parts.json#/parts/usb-panel/ratings/usb_through_hole_description/max"
+        ],
+        "source_id": "usb-panel-alternatives",
+        "status": "conflicting",
+        "value": null
+      }
+    }
+  },
+  "protection": {
+    "characteristic_source_ids": {
+      "inputs": [],
+      "source_id": "protection-study",
+      "status": "unverified",
+      "value": null
+    },
+    "closed_box_derate_factor": {
+      "inputs": [],
+      "source_id": "K7-data",
+      "status": "unverified",
+      "value": null
+    },
+    "closing_waveform_bound_id": {
+      "inputs": [],
+      "source_id": "protection-study",
+      "status": "unverified",
+      "value": null
+    },
+    "continuous_design_a": {
+      "inputs": [],
+      "source_id": "D-9",
+      "status": "approved_decision",
+      "value": 7
+    },
+    "fault_range_a": {
+      "inputs": [],
+      "source_id": "protection-study",
+      "status": "unverified",
+      "value": null
+    },
+    "fuse_continuous_fraction": {
+      "inputs": [],
+      "source_id": "fuse-temperatures",
+      "status": "unverified",
+      "value": 0.75
+    },
+    "fuse_temperature_range_c": {
+      "inputs": [],
+      "source_id": "fuse-temperatures",
+      "status": "unverified",
+      "value": [
+        50,
+        60
+      ]
+    },
+    "layout_derate_factor": {
+      "inputs": [],
+      "source_id": "A-21",
+      "status": "unverified",
+      "value": 0.7
+    },
+    "main_fuse_instance_id": "main-fuse",
+    "main_holder_instance_id": "main-holder",
+    "selective_current_range_a": {
+      "inputs": [],
+      "source_id": "protection-study",
+      "status": "unverified",
+      "value": null
+    },
+    "selectivity_order": {
+      "inputs": [],
+      "source_id": "protection-study",
+      "status": "unverified",
+      "value": null
+    },
+    "switch_instance_id": "switch",
+    "temperature_loading_factor": {
+      "inputs": [],
+      "source_id": "fuse-temperatures",
+      "status": "unverified",
+      "value": null
+    }
+  },
+  "schema_version": 1,
+  "thermal": {
+    "contact_checks": [],
+    "estimates": [
+      {
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 35
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 0.95068
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "on"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "brightness_cap"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 55.9
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "estimate_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": 49
+        },
+        "range_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": [
+            43,
+            60
+          ]
+        },
+        "target_id": "wg:case"
+      },
+      {
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 35
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 0.95068
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "off"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "brightness_cap"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 55.9
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "estimate_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": 64
+        },
+        "range_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": [
+            51,
+            91
+          ]
+        },
+        "target_id": "wg:case"
+      },
+      {
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 35
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 0.976427
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "on"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "design"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 186.4
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "estimate_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": 56
+        },
+        "range_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": [
+            48,
+            72
+          ]
+        },
+        "target_id": "wg:case"
+      },
+      {
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 35
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 0.976427
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "off"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "design"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": 186.4
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "cool-study",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "estimate_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": 78
+        },
+        "range_c": {
+          "inputs": [],
+          "source_id": "cool-study",
+          "status": "inferred",
+          "value": [
+            59,
+            117
+          ]
+        },
+        "target_id": "wg:case"
+      },
+      {
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "inferred",
+            "value": 35
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "unverified",
+            "value": null
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "inferred",
+            "value": "no_load"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "inferred",
+            "value": 0
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "inferred",
+            "value": "worst_sun"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "cool-sun",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "estimate_c": {
+          "inputs": [],
+          "source_id": "cool-sun",
+          "status": "unverified",
+          "value": null
+        },
+        "range_c": {
+          "inputs": [],
+          "source_id": "cool-sun",
+          "status": "inferred",
+          "value": [
+            53,
+            64
+          ]
+        },
+        "target_id": "box:local-air"
+      }
+    ],
+    "hot_zone_ids": {
+      "inputs": [],
+      "source_id": "cool-reserve",
+      "status": "inferred",
+      "value": [
+        "wg:fins-hot",
+        "wg:outlet-hot"
+      ]
+    },
+    "id": "wg-base-fan",
+    "installed_state": {
+      "inputs": [],
+      "source_id": "D-10",
+      "status": "approved_decision",
+      "value": "base_fan_only"
+    },
+    "orientation_checks": [
+      {
+        "instance_id": "wg",
+        "local_axis": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": [
+            1,
+            0,
+            0
+          ]
+        },
+        "max_deviation_rad": {
+          "inputs": [],
+          "source_id": "D-10",
+          "status": "approved_decision",
+          "value": 0
+        },
+        "worn_relation": {
+          "inputs": [],
+          "source_id": "D-10",
+          "status": "approved_decision",
+          "value": "collinear"
+        }
+      },
+      {
+        "instance_id": "wg",
+        "local_axis": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": [
+            0,
+            0,
+            1
+          ]
+        },
+        "max_deviation_rad": {
+          "inputs": [],
+          "source_id": "D-10",
+          "status": "approved_decision",
+          "value": 0
+        },
+        "worn_relation": {
+          "inputs": [],
+          "source_id": "D-10",
+          "status": "approved_decision",
+          "value": "perpendicular"
+        }
+      },
+      {
+        "instance_id": "fan",
+        "local_axis": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": [
+            1,
+            0,
+            0
+          ]
+        },
+        "max_deviation_rad": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": 0
+        },
+        "worn_relation": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": "parallel"
+        }
+      },
+      {
+        "instance_id": "wg",
+        "local_axis": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": [
+            1,
+            0,
+            0
+          ]
+        },
+        "max_deviation_rad": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": 0
+        },
+        "worn_relation": {
+          "inputs": [],
+          "source_id": "cool-reserve",
+          "status": "inferred",
+          "value": "parallel"
+        }
+      }
+    ],
+    "rationale": {
+      "inputs": [],
+      "source_id": "cool-reserve",
+      "status": "inferred",
+      "value": "Ears on the base plate; fins toward lid, aligned with worn vertical; fitted 5 V fan recirculates along channels inside the sealed box. Preserve fan inlet 60 mm, outlet 50 mm, fin top 20 mm, and reserve 184 × 123 × 3 mm for an optional base spreader with the resulting raised body; route installed no-spreader state. No legacy riser, lid spreader or external exhaust. The diagnostic estimates use prior shade study loads, not D-9 commissioning loads. At 0.9 efficiency, the earlier 186.4 W load implies about 20.7 W loss, not 4.5 W. Fan-off and full-sun safety remain unproven."
+    },
+    "required_instance_ids": {
+      "inputs": [],
+      "source_id": "D-10",
+      "status": "approved_decision",
+      "value": [
+        "wg",
+        "fan"
+      ]
+    },
+    "required_reserve_ids": {
+      "inputs": [],
+      "source_id": "D-10",
+      "status": "approved_decision",
+      "value": [
+        "wg:fin-top",
+        "wg:fan-inlet",
+        "wg:fan-outlet",
+        "wg:base-spreader",
+        "wg:base-spreader-leads",
+        "wg:raised-body-fallback"
+      ]
+    },
+    "reserve_occupant_ids": {
+      "wg:base-spreader": {
+        "inputs": [
+          "sources.json#/sources/D-10"
+        ],
+        "source_id": "data-r27",
+        "status": "inferred",
+        "value": [
+          "wg",
+          "fan"
+        ]
+      },
+      "wg:base-spreader-leads": {
+        "inputs": [],
+        "source_id": "D-21",
+        "status": "approved_decision",
+        "value": [
+          "wg"
+        ]
+      },
+      "wg:fan-inlet": {
+        "inputs": [],
+        "source_id": "D-10",
+        "status": "approved_decision",
+        "value": [
+          "fan"
+        ]
+      },
+      "wg:fan-outlet": {
+        "inputs": [],
+        "source_id": "D-10",
+        "status": "approved_decision",
+        "value": []
+      },
+      "wg:fin-top": {
+        "inputs": [],
+        "source_id": "D-10",
+        "status": "approved_decision",
+        "value": []
+      },
+      "wg:raised-body-fallback": {
+        "inputs": [],
+        "source_id": "D-10",
+        "status": "approved_decision",
+        "value": [
+          "wg"
+        ]
+      }
+    },
+    "steps": {
+      "brightness-cap-10-min": {
+        "abort_case_c": {
+          "inputs": [
+            "rules.json#/limits/wg_case_limit_c"
+          ],
+          "source_id": "cap-abort-guard",
+          "status": "inferred",
+          "value": 60.0
+        },
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "on"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "brightness_cap"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "duration_s": {
+          "inputs": [],
+          "source_id": "H-21",
+          "status": "requirement",
+          "value": 600
+        },
+        "id": "brightness-cap-10-min",
+        "kind": "legacy_10min",
+        "steady_criterion": null,
+        "target_limits": {
+          "audio:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "box:exterior": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "box:lid-open-touch": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "box:wearer-back": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "fan:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "five:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "lvd:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "nine:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:accessible-metal": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:case": {
+            "inputs": [],
+            "source_id": "H-21",
+            "status": "requirement",
+            "value": 60
+          }
+        },
+        "touch_criteria_ids": [
+          "reachable-plastic",
+          "reachable-metal",
+          "wearer-back"
+        ]
+      },
+      "cap-off-steady": {
+        "abort_case_c": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": null
+        },
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "off"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "brightness_cap"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "duration_s": null,
+        "id": "cap-off-steady",
+        "kind": "steady",
+        "steady_criterion": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": "Provisional steady criterion: <0.5 °C rise over 15 min; closed, latched and worn orientation with back blocked; keep continuous battery current ≤7 A, not the former design test load."
+        },
+        "target_limits": {
+          "audio:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "box:exterior": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "box:lid-open-touch": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "box:wearer-back": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "fan:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "five:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "lvd:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "nine:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:accessible-metal": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:case": {
+            "inputs": [],
+            "source_id": "H-21",
+            "status": "requirement",
+            "value": 60
+          }
+        },
+        "touch_criteria_ids": [
+          "reachable-plastic",
+          "reachable-metal",
+          "wearer-back"
+        ]
+      },
+      "cap-on-steady": {
+        "abort_case_c": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": null
+        },
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "on"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "brightness_cap"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "duration_s": null,
+        "id": "cap-on-steady",
+        "kind": "steady",
+        "steady_criterion": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": "Provisional steady criterion: <0.5 °C rise over 15 min; closed, latched and worn orientation with back blocked; keep continuous battery current ≤7 A, not the former design test load."
+        },
+        "target_limits": {
+          "audio:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "box:exterior": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "box:lid-open-touch": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "box:wearer-back": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "fan:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "five:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "lvd:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "nine:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:accessible-metal": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:case": {
+            "inputs": [],
+            "source_id": "H-21",
+            "status": "requirement",
+            "value": 60
+          }
+        },
+        "touch_criteria_ids": [
+          "reachable-plastic",
+          "reachable-metal",
+          "wearer-back"
+        ]
+      },
+      "design-off-steady": {
+        "abort_case_c": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": null
+        },
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "off"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "design"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "duration_s": null,
+        "id": "design-off-steady",
+        "kind": "steady",
+        "steady_criterion": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": "Provisional steady criterion: <0.5 °C rise over 15 min; closed, latched and worn orientation with back blocked; keep continuous battery current ≤7 A, not the former design test load."
+        },
+        "target_limits": {
+          "audio:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "box:exterior": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "box:lid-open-touch": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "box:wearer-back": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "fan:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "five:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "lvd:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "nine:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:accessible-metal": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:case": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          }
+        },
+        "touch_criteria_ids": [
+          "reachable-plastic",
+          "reachable-metal",
+          "wearer-back"
+        ]
+      },
+      "design-on-steady": {
+        "abort_case_c": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": null
+        },
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "on"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "design"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "duration_s": null,
+        "id": "design-on-steady",
+        "kind": "steady",
+        "steady_criterion": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": "Provisional steady criterion: <0.5 °C rise over 15 min; closed, latched and worn orientation with back blocked; keep continuous battery current ≤7 A, not the former design test load."
+        },
+        "target_limits": {
+          "audio:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "box:exterior": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "box:lid-open-touch": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "box:wearer-back": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "fan:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "five:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "lvd:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "nine:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:accessible-metal": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:case": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          }
+        },
+        "touch_criteria_ids": [
+          "reachable-plastic",
+          "reachable-metal",
+          "wearer-back"
+        ]
+      },
+      "efficiency": {
+        "abort_case_c": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": null
+        },
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "on"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "design"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "shade"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "duration_s": null,
+        "id": "efficiency",
+        "kind": "measure_efficiency",
+        "steady_criterion": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": "Record input and output power under scoped loads at stable readings; document case, local air and abort limits before any run."
+        },
+        "target_limits": {
+          "audio:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "box:exterior": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "box:lid-open-touch": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "box:wearer-back": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "fan:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "five:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "lvd:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "nine:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:accessible-metal": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:case": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          }
+        },
+        "touch_criteria_ids": [
+          "reachable-plastic",
+          "reachable-metal",
+          "wearer-back"
+        ]
+      },
+      "worst-ambient-sun": {
+        "abort_case_c": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": null
+        },
+        "conditions": {
+          "ambient_c": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "back_blocked": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          },
+          "efficiency": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "fan": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "on"
+          },
+          "load": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "design"
+          },
+          "load_w": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          },
+          "solar": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": "worst_sun"
+          },
+          "still_air": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "inferred",
+            "value": true
+          }
+        },
+        "duration_s": null,
+        "id": "worst-ambient-sun",
+        "kind": "corrected_worst_case",
+        "steady_criterion": {
+          "inputs": [],
+          "source_id": "heat-plan",
+          "status": "unverified",
+          "value": "Observe until instrument readings stabilize; provisional research criterion less than 0.5 °C rise over a 15-minute interval; revise and approve test duration and abort threshold before testing. Worst case requires measurement or conservative correction of matched measured data, not a model."
+        },
+        "target_limits": {
+          "audio:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "box:exterior": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "box:lid-open-touch": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "box:wearer-back": {
+            "inputs": [],
+            "source_id": "touch-iso",
+            "status": "unverified",
+            "value": null
+          },
+          "fan:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "five:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "lvd:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "nine:local-air": {
+            "inputs": [],
+            "source_id": "needs-measurement",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:accessible-metal": {
+            "inputs": [],
+            "source_id": "touch-cenelec",
+            "status": "unverified",
+            "value": null
+          },
+          "wg:case": {
+            "inputs": [],
+            "source_id": "heat-plan",
+            "status": "unverified",
+            "value": null
+          }
+        },
+        "touch_criteria_ids": [
+          "reachable-plastic",
+          "reachable-metal",
+          "wearer-back"
+        ]
+      }
+    }
+  },
+  "touch_criteria": {
+    "reachable-metal": {
+      "approval_source_id": null,
+      "area_fraction_upper": {
+        "inputs": [],
+        "source_id": "touch-area",
+        "status": "unverified",
+        "value": null
+      },
+      "contact_duration_s": {
+        "inputs": [],
+        "source_id": "touch-iso",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "reachable-metal",
+      "material": {
+        "inputs": [],
+        "source_id": "heat-plan",
+        "status": "unverified",
+        "value": "uncoated metal"
+      },
+      "max_c": {
+        "inputs": [],
+        "source_id": "touch-cenelec",
+        "status": "unverified",
+        "value": null
+      },
+      "target_ids": {
+        "inputs": [],
+        "source_id": "heat-plan",
+        "status": "inferred",
+        "value": [
+          "wg:accessible-metal"
+        ]
+      }
+    },
+    "reachable-plastic": {
+      "approval_source_id": null,
+      "area_fraction_upper": {
+        "inputs": [],
+        "source_id": "touch-area",
+        "status": "unverified",
+        "value": null
+      },
+      "contact_duration_s": {
+        "inputs": [],
+        "source_id": "touch-iso",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "reachable-plastic",
+      "material": {
+        "inputs": [],
+        "source_id": "heat-plan",
+        "status": "unverified",
+        "value": "enclosure plastic"
+      },
+      "max_c": {
+        "inputs": [],
+        "source_id": "touch-iso",
+        "status": "unverified",
+        "value": null
+      },
+      "target_ids": {
+        "inputs": [],
+        "source_id": "heat-plan",
+        "status": "inferred",
+        "value": [
+          "box:exterior",
+          "box:lid-open-touch"
+        ]
+      }
+    },
+    "wearer-back": {
+      "approval_source_id": null,
+      "area_fraction_upper": {
+        "inputs": [],
+        "source_id": "touch-area",
+        "status": "unverified",
+        "value": null
+      },
+      "contact_duration_s": {
+        "inputs": [],
+        "source_id": "touch-iso",
+        "status": "unverified",
+        "value": null
+      },
+      "id": "wearer-back",
+      "material": {
+        "inputs": [],
+        "source_id": "heat-plan",
+        "status": "unverified",
+        "value": "skin-facing enclosure plastic"
+      },
+      "max_c": {
+        "inputs": [],
+        "source_id": "touch-iso",
+        "status": "unverified",
+        "value": null
+      },
+      "target_ids": {
+        "inputs": [],
+        "source_id": "heat-plan",
+        "status": "inferred",
+        "value": [
+          "box:wearer-back"
+        ]
+      }
+    }
+  },
+  "waypoints": {
+    "bat-bat-fuse": {
+      "bundle_id": "bat-jacket",
+      "conductor_id": "bat-fuse",
+      "id": "bat-bat-fuse",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          -2.45,
+          0,
+          0
+        ]
+      },
+      "mount_instance_id": "bat",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-bat/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-bat/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      }
+    },
+    "bat-bat-lvd": {
+      "bundle_id": "bat-jacket",
+      "conductor_id": "bat-lvd",
+      "id": "bat-bat-lvd",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          2.45,
+          0,
+          0
+        ]
+      },
+      "mount_instance_id": "bat",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-bat/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-bat/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      }
+    },
+    "key-strap-common": {
+      "bundle_id": "key-jacket",
+      "conductor_id": "strap-common",
+      "id": "key-strap-common",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          -2.15,
+          0,
+          0
+        ]
+      },
+      "mount_instance_id": "key",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "key-strap-d10": {
+      "bundle_id": "key-jacket",
+      "conductor_id": "strap-d10",
+      "id": "key-strap-d10",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          2.15,
+          0,
+          0
+        ]
+      },
+      "mount_instance_id": "key",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "key-strap-d11": {
+      "bundle_id": "key-jacket",
+      "conductor_id": "strap-d11",
+      "id": "key-strap-d11",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          0,
+          -2.15,
+          0
+        ]
+      },
+      "mount_instance_id": "key",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "key-strap-d6": {
+      "bundle_id": "key-jacket",
+      "conductor_id": "strap-d6",
+      "id": "key-strap-d6",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          0,
+          2.15,
+          0
+        ]
+      },
+      "mount_instance_id": "key",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "key-strap-d7": {
+      "bundle_id": "key-jacket",
+      "conductor_id": "strap-d7",
+      "id": "key-strap-d7",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          0,
+          0,
+          0
+        ]
+      },
+      "mount_instance_id": "key",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-key/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "leg-branch-leg-l": {
+      "bundle_id": "leg-jacket",
+      "conductor_id": "branch-leg-l",
+      "id": "leg-branch-leg-l",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [
+          "rules.json#/waypoints/leg-branch-leg-l/straight_before_mm",
+          "parts.json#/wire_profiles/w16-dt/od_mm",
+          "parts.json#/wire_profiles/w16-dt/od_tolerance_mm"
+        ],
+        "source_id": "gland-station-clearance",
+        "status": "inferred",
+        "value": [
+          -1.7,
+          -1.7,
+          0
+        ]
+      },
+      "mount_instance_id": "leg",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "leg-branch-leg-r": {
+      "bundle_id": "leg-jacket",
+      "conductor_id": "branch-leg-r",
+      "id": "leg-branch-leg-r",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [
+          "rules.json#/waypoints/leg-branch-leg-r/straight_before_mm",
+          "parts.json#/wire_profiles/w16-dt/od_mm",
+          "parts.json#/wire_profiles/w16-dt/od_tolerance_mm"
+        ],
+        "source_id": "gland-station-clearance",
+        "status": "inferred",
+        "value": [
+          1.7,
+          -1.7,
+          0
+        ]
+      },
+      "mount_instance_id": "leg",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "leg-leg-data": {
+      "bundle_id": "leg-jacket",
+      "conductor_id": "leg-data",
+      "id": "leg-leg-data",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [
+          "rules.json#/waypoints/leg-leg-data/straight_before_mm",
+          "parts.json#/wire_profiles/w20/od_mm",
+          "parts.json#/wire_profiles/w20/od_tolerance_mm"
+        ],
+        "source_id": "gland-station-clearance",
+        "status": "inferred",
+        "value": [
+          1.7,
+          1.7,
+          0
+        ]
+      },
+      "mount_instance_id": "leg",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "leg-leg-return": {
+      "bundle_id": "leg-jacket",
+      "conductor_id": "leg-return",
+      "id": "leg-leg-return",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [
+          "rules.json#/waypoints/leg-leg-return/straight_before_mm",
+          "parts.json#/wire_profiles/w16-dt/od_mm",
+          "parts.json#/wire_profiles/w16-dt/od_tolerance_mm"
+        ],
+        "source_id": "gland-station-clearance",
+        "status": "inferred",
+        "value": [
+          -1.7,
+          1.7,
+          0
+        ]
+      },
+      "mount_instance_id": "leg",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-leg/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-branch-body": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "branch-body",
+      "id": "mast-branch-body",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          -1.85,
+          -1.8,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-branch-neck-head": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "branch-neck-head",
+      "id": "mast-branch-neck-head",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          1.85,
+          -1.8,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-mast-body-data": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "mast-body-data",
+      "id": "mast-mast-body-data",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          -3.55,
+          0.95,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-mast-head-data": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "mast-head-data",
+      "id": "mast-mast-head-data",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          3.55,
+          0.95,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-mast-neck-data": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "mast-neck-data",
+      "id": "mast-mast-neck-data",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [
+          "rules.json#/waypoints/mast-mast-neck-data/straight_before_mm",
+          "parts.json#/wire_profiles/w20/od_mm",
+          "parts.json#/wire_profiles/w20/od_tolerance_mm"
+        ],
+        "source_id": "gland-station-clearance",
+        "status": "inferred",
+        "value": [
+          -2.1,
+          3.4,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-mast-return": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "mast-return",
+      "id": "mast-mast-return",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          0,
+          1.6,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-mast-spk-minus": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "mast-spk-minus",
+      "id": "mast-mast-spk-minus",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [
+          "rules.json#/waypoints/mast-mast-spk-minus/straight_before_mm",
+          "parts.json#/wire_profiles/w20/od_mm",
+          "parts.json#/wire_profiles/w20/od_tolerance_mm"
+        ],
+        "source_id": "gland-station-clearance",
+        "status": "inferred",
+        "value": [
+          2.1,
+          3.4,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    },
+    "mast-mast-spk-plus": {
+      "bundle_id": "mast-jacket",
+      "conductor_id": "mast-spk-plus",
+      "id": "mast-mast-spk-plus",
+      "local_axis": {
+        "inputs": [],
+        "source_id": "H-40",
+        "status": "requirement",
+        "value": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "local_station_mm": {
+        "inputs": [],
+        "source_id": "gland-geometry",
+        "status": "inferred",
+        "value": [
+          0,
+          -4.25,
+          0
+        ]
+      },
+      "mount_instance_id": "mast",
+      "portal_id": "portal",
+      "straight_after_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 54.0
+      },
+      "straight_before_mm": {
+        "inputs": [
+          "parts.json#/parts/pg16-mast/observations/zero_wall_reach_mm"
+        ],
+        "source_id": "gland-straights",
+        "status": "unverified",
+        "value": 34.0
+      }
+    }
+  }
+}

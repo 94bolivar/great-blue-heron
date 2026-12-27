@@ -1,0 +1,2 @@
+# keep every byte, so that SHA256SUMS stays valid after a checkout
+* -text

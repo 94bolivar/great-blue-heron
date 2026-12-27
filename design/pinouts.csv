@@ -1,0 +1,89 @@
+connector_or_part,pin_or_terminal,carries,wire,colour,awg,other_end
+DT8P,1,+24 V body (fused),branch-body,red,16,branch-block:out-4
+DT8P,2,"ground, mast",mast-return,black,16,gnd:screw-b2
+DT8P,3,"data line, body",mast-body-data,blue,20,pcb:body-data
+DT8P,4,"data line, neck",mast-neck-data,blue,20,pcb:neck-data
+DT8P,5,"data line, head",mast-head-data,blue,20,pcb:head-data
+DT8P,6,speaker +,mast-spk-plus,grey,20,pcb:spk-plus
+DT8P,7,speaker -,mast-spk-minus,grey,20,pcb:spk-minus
+DT8P,8,+24 V neck and head (fused),branch-neck-head,red,16,branch-block:out-3
+DT6P,1,+24 V left leg (fused),branch-leg-l,red,16,branch-block:out-1
+DT6P,2,+24 V right leg (fused),branch-leg-r,red,16,branch-block:out-2
+DT6P,3,"ground, legs",leg-return,black,16,gnd:screw-b8
+DT6P,4,"data line, legs",leg-data,blue,20,pcb:leg-data
+DT6P,5,"sealing plug, no contact",,,,
+DT6P,6,"sealing plug, no contact",,,,
+strap-buttons,key1,"strap button, Nano D6",strap-d6,yellow,22,pcb:key1
+strap-buttons,key2,"strap button, Nano D7",strap-d7,yellow,22,pcb:key2
+strap-buttons,key3,"strap button, Nano D10",strap-d10,yellow,22,pcb:key3
+strap-buttons,key4,"strap button, Nano D11",strap-d11,yellow,22,pcb:key4
+strap-buttons,key5,"strap buttons, common ground",strap-common,black,22,pcb:key5
+pcb,audio-return,return,audio-star-return,black,22,gnd:screw-a2
+pcb,body-data,"data line, body",mast-body-data,blue,20,dt8p:c3
+pcb,fan-feed,supply,fan-supply,blue,20,fan:plus
+pcb,five-rail,supply,five-logic,blue,18/20,five:out-plus
+pcb,head-data,"data line, head",mast-head-data,blue,20,dt8p:c5
+pcb,key1,"strap button, Nano D6",strap-d6,yellow,22,strap-buttons:key1
+pcb,key2,"strap button, Nano D7",strap-d7,yellow,22,strap-buttons:key2
+pcb,key3,"strap button, Nano D10",strap-d10,yellow,22,strap-buttons:key3
+pcb,key4,"strap button, Nano D11",strap-d11,yellow,22,strap-buttons:key4
+pcb,key5,"strap buttons, common ground",strap-common,black,22,strap-buttons:key5
+pcb,leg-data,"data line, legs",leg-data,blue,20,dt6p:c4
+pcb,logic-return,return,logic-star-return,black,20,gnd:screw-b9
+pcb,nano-return,return,nano-star-return,black,22,gnd:screw-b1
+pcb,neck-data,"data line, neck",mast-neck-data,blue,20,dt8p:c4
+pcb,sense,sense,hv-sense,orange,22,sense-resistor:b
+pcb,spk-minus,speaker -,mast-spk-minus,grey,20,dt8p:c7
+pcb,spk-plus,speaker +,mast-spk-plus,grey,20,dt8p:c6
+pcb,vin,supply,nine-vin,violet,22,nine:out-plus
+nano,usb,usb,usb-data,,None,usb:tail
+wg,in-minus,return,wg-input-return,black,12,gnd:stud-1
+wg,in-plus,supply,hv-wg,red,12,hv:stud-2
+wg,out-minus,return,wg-output-return,black,14,gnd:screw-a3
+wg,out-plus,supply,wg-block,red,14,branch-block:feed
+five,in-minus,return,five-input-return,black,16/18,gnd:screw-b10
+five,in-plus,supply,five-input-protected,red,18,five-inline-fuse:b-plus
+five,out-minus,return,five-output-return,black,20/18,gnd:screw-a5
+five,out-plus,supply,five-logic,blue,18/20,pcb:five-rail
+nine,in-minus,return,nine-input-return,black,16,gnd:screw-a4
+nine,in-plus,supply,hv-nine,red,16,hv:stud-3
+nine,out-minus,return,nine-output-return,black,22,gnd:screw-a10
+nine,out-plus,supply,nine-vin,violet,22,pcb:vin
+lvd,b-minus,return,bat-lvd,black,12,battery-receiver:negative
+lvd,b-plus,supply,switch-lvd,red,12,switch:load
+lvd,l-minus,return,lvd-gnd,black,12,gnd:stud-2
+lvd,l-plus,supply,lvd-hv,red,12,hv:stud-4
+switch,line,supply,fuse-switch,red,12,main-holder:load
+switch,load,supply,switch-lvd,red,12,lvd:b-plus
+main-holder,line,battery positive,bat-fuse,red,12,battery-receiver:positive
+main-holder,load,supply,fuse-switch,red,12,switch:line
+five-inline-fuse,a-plus,supply,hv-five,red,16/18,hv:stud-1
+five-inline-fuse,b-plus,supply,five-input-protected,red,18,five:in-plus
+branch-block,feed,supply,wg-block,red,14,wg:out-plus
+branch-block,out-1,+24 V left leg (fused),branch-leg-l,red,16,dt6p:c1
+branch-block,out-2,+24 V right leg (fused),branch-leg-r,red,16,dt6p:c2
+branch-block,out-3,+24 V neck and head (fused),branch-neck-head,red,16,dt8p:c8
+branch-block,out-4,+24 V body (fused),branch-body,red,16,dt8p:c1
+hv,stud-1,supply,hv-five,red,16/18,five-inline-fuse:a-plus
+hv,stud-2,supply,hv-wg,red,12,wg:in-plus
+hv,stud-3,supply,hv-nine,red,16,nine:in-plus
+hv,stud-4,supply,lvd-hv,red,12,lvd:l-plus
+gnd,screw-a10,return,nine-output-return,black,22,nine:out-minus
+gnd,screw-a2,return,audio-star-return,black,22,pcb:audio-return
+gnd,screw-a3,return,wg-output-return,black,14,wg:out-minus
+gnd,screw-a4,return,nine-input-return,black,16,nine:in-minus
+gnd,screw-a5,return,five-output-return,black,20/18,five:out-minus
+gnd,screw-a8,return,fan-return,black,20,fan:minus
+gnd,screw-b1,return,nano-star-return,black,22,pcb:nano-return
+gnd,screw-b10,return,five-input-return,black,16/18,five:in-minus
+gnd,screw-b2,"ground, mast",mast-return,black,16,dt8p:c2
+gnd,screw-b8,"ground, legs",leg-return,black,16,dt6p:c3
+gnd,screw-b9,return,logic-star-return,black,20,pcb:logic-return
+gnd,stud-1,return,wg-input-return,black,12,wg:in-minus
+gnd,stud-2,return,lvd-gnd,black,12,lvd:l-minus
+fan,minus,return,fan-return,black,20,gnd:screw-a8
+fan,plus,supply,fan-supply,blue,20,pcb:fan-feed
+battery-receiver,negative,return,bat-lvd,black,12,lvd:b-minus
+battery-receiver,positive,battery positive,bat-fuse,red,12,main-holder:line
+usb,tail,usb,usb-data,,None,nano:usb
+sense-resistor,b,sense,hv-sense,orange,22,pcb:sense

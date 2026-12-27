@@ -1,0 +1,24 @@
+component,hole,x_mm,y_mm,read_from_object,dimension_basis
+box,plate-hole-0,-165.0,-114.0,box:plate-hole-0-access-zone,derived
+box,plate-hole-1,-165.0,114.0,box:plate-hole-1-access-zone,derived
+box,plate-hole-2,165.0,-114.0,box:plate-hole-2-access-zone,derived
+box,plate-hole-3,165.0,114.0,box:plate-hole-3-access-zone,derived
+branch-block,hole-0,-48.5,45.4,branch-block:hole-0-pan-head-proxy,"derived, estimate"
+branch-block,hole-1,-48.5,110.5,branch-block:hole-1-pan-head-proxy,"derived, estimate"
+five,ear-0,36.0,85.5,five:ear-0,derived
+five,ear-1,36.0,30.5,five:ear-1,derived
+gnd,hole-0,100.8,-112.1,gnd:hole-0-pan-head-proxy,"derived, estimate"
+gnd,hole-1,100.8,103.8,gnd:hole-1-pan-head-proxy,"derived, estimate"
+hv,hole-0,-69.75,5.0,hv:hole-0-pan-head-proxy,"derived, estimate"
+hv,hole-1,63.6,5.0,hv:hole-1-pan-head-proxy,"derived, estimate"
+lvd,hole-0,28.5,-19.4,lvd:hole-0-fastener-envelope,derived
+lvd,hole-1,-38.0,-19.4,lvd:hole-1-fastener-envelope,derived
+lvd,hole-2,-38.0,-60.75,lvd:hole-2-fastener-envelope,derived
+lvd,hole-3,28.5,-60.75,lvd:hole-3-fastener-envelope,derived
+main-rail,rail-hole-0,140.0,-29.0,main-rail:rail-hole-0-driver-zone,derived
+main-rail,rail-hole-1,140.0,19.0,main-rail:rail-hole-1-driver-zone,derived
+pcb,standoff-0,-81.2,-95.0,pcb:standoff-0,derived
+pcb,standoff-1,-5.0,-95.0,pcb:standoff-1,derived
+pcb,standoff-2,71.2,-95.0,pcb:standoff-2,derived
+wg,ear-0,-133.35,-8.45,wg:ear-0-fastener-envelope,derived
+wg,ear-1,-133.35,-73.55,wg:ear-1-fastener-envelope,derived

@@ -1,0 +1,8 @@
+id,for,wall,x_mm,y_mm,z_mm,shape,diameter_mm,size_xyz_mm,dimension_basis,note
+bat:cutout,"PG16 gland, battery cable",Y_POS,140.0,134.5,40.0,cylinder,22.7,,derived,
+breather:cutout,Pressure breather M12,Y_NEG,-100.0,-134.5,75.0,cylinder,12.0,,"derived, estimate",
+key:cutout,"PG16 gland, strap button cable",Y_NEG,-20.0,-134.5,80.0,cylinder,22.7,,derived,
+leg:cutout,"PG16 gland, leg cable",Y_POS,-135.0,134.5,45.0,cylinder,22.7,,derived,
+mast:cutout,"PG16 gland, mast cable",Y_NEG,130.0,-134.5,50.0,cylinder,22.7,,derived,
+switch:cutout,Main switch,Y_POS,60.0,134.5,55.0,cylinder,13.09,,"maker data sheet, derived",
+usb:cutout,USB-C panel socket,Y_NEG,30.0,-134.5,65.0,cylinder,24.3,,"derived, shop listing",round hole with one flat side: only the part inside x 19.35 to 43.15 mm is cut away
